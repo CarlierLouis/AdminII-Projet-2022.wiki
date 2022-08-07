@@ -11,6 +11,7 @@
 # Web
 * [Analyse du service Web](https://github.com/CarlierLouis/AdminII-Projet-2022/wiki/Analyse-du-service-Web)
 * [État de configuration du service Web](https://github.com/CarlierLouis/AdminII-Projet-2022/wiki/%C3%89tat-de-configuration-du-service-Web)
+* [Sécurisation du service Web](https://github.com/CarlierLouis/AdminII-Projet-2022/wiki/S%C3%A9curisation-du-service-Web)
 
 # Prototype
 * [Configuration du prototype](https://github.com/CarlierLouis/AdminII-Projet-2022/wiki/Configuration-du-prototype)
