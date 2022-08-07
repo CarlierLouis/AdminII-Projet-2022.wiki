@@ -7,6 +7,7 @@
 * [État de configuration du service DNS](https://github.com/CarlierLouis/AdminII-Projet-2022/wiki/%C3%89tat-de-configuration-du-service-DNS)
 
 # Web
+* [État de configuration du service Web](https://github.com/CarlierLouis/AdminII-Projet-2022/wiki/%C3%89tat-de-configuration-du-service-Web)
 
 # Prototype
 * [Configuration du prototype](https://github.com/CarlierLouis/AdminII-Projet-2022/wiki/Configuration-du-prototype)
