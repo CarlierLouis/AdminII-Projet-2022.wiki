@@ -8,6 +8,7 @@
 # Web
 
 # Prototype
+* [Configuration du prototype](https://github.com/CarlierLouis/AdminII-Projet-2022/wiki/Configuration-du-prototype)
 
 # Article LoRaWAN 
 * [Article LoRaWAN ](https://github.com/CarlierLouis/AdminII-Projet-2022/wiki/Article-LoRaWAN)
