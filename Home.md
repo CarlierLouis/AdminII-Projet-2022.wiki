@@ -1,4 +1,4 @@
-# Wiki du projet d'admin II
+# Accueil : Wiki du projet d'admin II
 
 ## Membre
 * Carlier Louis
@@ -6,8 +6,8 @@
 ## Tâches à réaliser
 
 |                | DNS | Web | Mail | Service internes | Prototype |
-| :--------------|----:| ---:| ----:| ----------------:|----------:|
+| :--------------|:---:| :--:| :---:| :---------------:|:---------:|
 | Analyse        |     |     |      |                  |           |
-| Configuration  |     |     |      |                  |           |
+| Configuration  | X (2★) |  X (2★)  |      |                  |     X (2★)    |
 | Documentation  |     |     |      |                  |           |
-| Sécurisation   |     |     |      |                  |           |
+| Sécurisation   |  X (2★)  |  X (3★)  |      |                  |           |
