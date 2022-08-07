@@ -5,7 +5,7 @@
 
 ## Tâches à réaliser
 
-|                | DNS | Web | Mail | Service internes | Prototype |
+|                | DNS | Web | Mail | Services internes | Prototype |
 | :--------------|:---:| :--:| :---:| :---------------:|:---------:|
 | Analyse        |     |     |      |                  |           |
 | Configuration  | X (2★) |  X (2★)  |       |                  |     X (2★)    |
