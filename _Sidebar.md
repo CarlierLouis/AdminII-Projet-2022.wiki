@@ -5,6 +5,7 @@
 
 # DNS
 * [État de configuration du service DNS](https://github.com/CarlierLouis/AdminII-Projet-2022/wiki/%C3%89tat-de-configuration-du-service-DNS)
+* [Analyse du service DNS](https://github.com/CarlierLouis/AdminII-Projet-2022/wiki/Analyse-du-service-DNS)
 
 # Web
 * [État de configuration du service Web](https://github.com/CarlierLouis/AdminII-Projet-2022/wiki/%C3%89tat-de-configuration-du-service-Web)
