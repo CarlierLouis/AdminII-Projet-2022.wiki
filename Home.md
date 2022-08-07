@@ -8,6 +8,6 @@
 |                | DNS | Web | Mail | Services internes | VoIP | Prototype |
 | :--------------|:---:| :--:| :---:| :---------------:|:---------:| :---------:|
 | Analyse        |     |     |      |                  |           |     |
-| Configuration  | X (2★) |  X (2★)  |       |                  |         |     X (2★)  |
+| Configuration  | X (2★) |  X (2★)  |    /   |     /             |    /     |     X (2★)  |
 | Documentation  |     |     |      |                  |           |         | 
-| Sécurisation   |  X (2★)  |  X (3★)  |      |                  |           |      |  
+| Sécurisation   |  X (2★)  |  X (3★)  |      |      /            |        /   |    /  |  
