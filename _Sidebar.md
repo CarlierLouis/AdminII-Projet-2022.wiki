@@ -4,8 +4,8 @@
 * [Schéma du réseau WoodyToys](https://github.com/CarlierLouis/AdminII-Projet-2022/wiki/Sch%C3%A9ma-du-r%C3%A9seau-WoodyToys)
 
 # DNS
-* [État de configuration du service DNS](https://github.com/CarlierLouis/AdminII-Projet-2022/wiki/%C3%89tat-de-configuration-du-service-DNS)
 * [Analyse du service DNS](https://github.com/CarlierLouis/AdminII-Projet-2022/wiki/Analyse-du-service-DNS)
+* [État de configuration du service DNS](https://github.com/CarlierLouis/AdminII-Projet-2022/wiki/%C3%89tat-de-configuration-du-service-DNS)
 
 # Web
 * [État de configuration du service Web](https://github.com/CarlierLouis/AdminII-Projet-2022/wiki/%C3%89tat-de-configuration-du-service-Web)
