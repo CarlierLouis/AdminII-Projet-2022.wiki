@@ -5,9 +5,9 @@
 
 ## Tâches à réaliser
 
-|                | DNS | Web | Mail | Services internes | Prototype |
-| :--------------|:---:| :--:| :---:| :---------------:|:---------:|
-| Analyse        |     |     |      |                  |           |
-| Configuration  | X (2★) |  X (2★)  |       |                  |     X (2★)    |
-| Documentation  |     |     |      |                  |           |
-| Sécurisation   |  X (2★)  |  X (3★)  |      |                  |           |
+|                | DNS | Web | Mail | Services internes | VoIP | Prototype |
+| :--------------|:---:| :--:| :---:| :---------------:|:---------:| :---------:|
+| Analyse        |     |     |      |                  |           |     |
+| Configuration  | X (2★) |  X (2★)  |       |                  |         |     X (2★)  |
+| Documentation  |     |     |      |                  |           |         | 
+| Sécurisation   |  X (2★)  |  X (3★)  |      |                  |           |      |  
