@@ -1,5 +1,5 @@
 # Schémas
-* [Schéma ru réseau WoodyToys](https://github.com/CarlierLouis/AdminII-Projet-2022/wiki/Sch%C3%A9ma-du-r%C3%A9seau-WoodyToys)
+* [Schéma du réseau WoodyToys](https://github.com/CarlierLouis/AdminII-Projet-2022/wiki/Sch%C3%A9ma-du-r%C3%A9seau-WoodyToys)
 
 # DNS
 
