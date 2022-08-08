@@ -15,3 +15,13 @@
 3) **PowerDNS**: est un serveur libre de nom de domaine sous licence GNU GPL. Il permet de gérer des noms de domaines dans une base de données PostgreSQL ou MySQL.
 
 4) **OpenDNS** : est un service gratuit de redirection DNS. Il se consulte via deux serveurs DNS récursifs accessibles sous des IP anycast. Le service permet les corrections automatiques des noms de domaines saisis par l'utilisateur ainsi qu'un service de blocage de certaines catégories de noms de domaines.
+
+### Comparatif des solutions envisagées:
+
+| DNS | Serveur autoritaire | Résolveur récursif | Sécurisation | Documentation | OS supportés | Facilité de configuration |
+| :---------------: | :---------------: | :---------------: | :---------------: | :---------------: | :---------------: | :---------------: |
+| BIND | Oui | Oui |  | X | X | |
+| CoreDNS | Non | Oui | | | | |
+| PowerDNS | Non | Non | X | | | X |
+| OpenDNS | Non | Oui | |  | | |
+
