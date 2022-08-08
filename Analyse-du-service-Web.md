@@ -1,3 +1,9 @@
 > ### _Carlier Louis_
 
-# B
+# Besoins techniques
+
+# Identification et comparaison des solutions possibles
+
+# Justification du choix effectué
+
+# Éléments de configuration
