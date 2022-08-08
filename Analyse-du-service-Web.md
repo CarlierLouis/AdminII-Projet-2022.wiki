@@ -2,6 +2,10 @@
 
 # Besoins techniques
 
+L'entreprise a besoin de 2 sites web "publics" destinés à ses clients:
+* Un site web statique en HTML/CSS pour le site vitrine destinée à la présentation de produits.
+* Un site web dynamique, en PHP interagissant avec une base de données MySQL pour la vente de jouets aux revendeurs.
+
 # Identification et comparaison des solutions possibles
 
 # Justification du choix effectué
