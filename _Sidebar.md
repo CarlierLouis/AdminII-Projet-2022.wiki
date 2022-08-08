@@ -8,7 +8,7 @@
 * [État de configuration du service DNS](https://github.com/CarlierLouis/AdminII-Projet-2022/wiki/%C3%89tat-de-configuration-du-service-DNS)
 * [Documentation du service DNS](https://github.com/CarlierLouis/AdminII-Projet-2022/wiki/Documentation-du-service-DNS)
 * [Sécurisation du service DNS](https://github.com/CarlierLouis/AdminII-Projet-2022/wiki/S%C3%A9curisation-du-service-DNS)
-* [Sources liées au DNS](https://github.com/CarlierLouis/AdminII-Projet-2022/wiki/Sources-DNS)
+* [Sources liées au DNS](https://github.com/CarlierLouis/AdminII-Projet-2022/wiki/Sources-li%C3%A9es-au--DNS)
 
 # Web
 * [Analyse du service Web](https://github.com/CarlierLouis/AdminII-Projet-2022/wiki/Analyse-du-service-Web)
