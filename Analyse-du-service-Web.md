@@ -3,8 +3,10 @@
 # Besoins techniques
 
 L'entreprise a besoin de 2 sites web "publics" destinés à ses clients:
-* Un site web statique en HTML/CSS pour le site vitrine destinée à la présentation de produits.
-* Un site web dynamique, en PHP interagissant avec une base de données MySQL pour la vente de jouets aux revendeurs.
+* Un site web statique en HTML/CSS pour le site vitrine destinée à la présentation de produits (www.woodytoys.be).
+* Un site web b2b dynamique, en PHP interagissant avec une base de données MySQL pour la vente de jouets aux revendeurs (b2b.woodytoys.be).
+
+Un service web doit alors être mis en place afin de rendre accessibles des 2 sites web 
 
 # Identification et comparaison des solutions possibles
 
