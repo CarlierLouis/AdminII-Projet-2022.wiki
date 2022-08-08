@@ -38,6 +38,7 @@ Malgré que sa configuration ne soit pas des plus simple, BIND permet donc d'eff
 
 # Éléments de configuration 
  * Création/configuration du conteneur Docker.
- * Installation et configuration de BIND9.
+ * Installation de BIND9.
+ * Configuration de BIND9.
  * Configuration du SOA externe (avec BIND9).
  * Configuration du fichier de zone.
