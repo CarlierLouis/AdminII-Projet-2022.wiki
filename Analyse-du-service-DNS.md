@@ -1,3 +1,4 @@
+> ### _Carlier Louis_
 # Besoins techniques
 
 * Le client a besoin que différents postes de travail dans l'entreprise aient un accès à l'extérieur du réseau. Un service de DNS externe qui répond aux requêtes Internet externes concernant les noms et adresses d’hôtes externes de la société doit alors être mis en place.
