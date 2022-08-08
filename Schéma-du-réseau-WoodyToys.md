@@ -1,4 +1,6 @@
-![Schéma-réseau-woodytoys](https://user-images.githubusercontent.com/63374771/183286549-7253af6b-e6a1-4507-aecf-d1ba1069b454.png)
+
+![Schémas-woodytoys](https://user-images.githubusercontent.com/63374771/183453757-002592a2-e7eb-4534-ac9d-c59fe84f3705.png)
+
 
 Voici le schéma du réseau WoodyToys, il est réparti en 3 zones distinctes, chaque zone contient plusieurs éléments/services à mettre en place :
 
