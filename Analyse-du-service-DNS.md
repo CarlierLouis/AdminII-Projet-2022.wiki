@@ -25,3 +25,12 @@
 | PowerDNS | Non | Non | X | | | X |
 | OpenDNS | Non | Oui | |  | | |
 
+# Justification du choix effectué
+
+## BIND9 (dernière version de BIND)
+J'ai choisi choisi d'utiliser ce serveur DNS car il est le plus utilisé sur internet (80% DNS monde), spécialement sur les systèmes de type UNIX.
+Il possède en conséquent une communauté ainsi qu'une documentation importante, ce qui est utile pour notre travail et la configuration de nos services.
+De plus BIND est très flexible et peu être installé et utilisé sur de nombreux systèmes d'exploitation.
+Ce DNS est également très stable, peut être utilisé à la fois comme serveur faisant autorité et comme résolveur récursif.
+
+Malgré que sa configuration ne soit pas des plus simple, BIND permet donc d'effectuer toutes les demandes du client et c'est pour cela qu'il a été choisi.
