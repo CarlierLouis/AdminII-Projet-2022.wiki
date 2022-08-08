@@ -34,3 +34,9 @@ De plus BIND est très flexible et peu être installé et utilisé sur de nombre
 Ce DNS est également très stable, peut être utilisé à la fois comme serveur faisant autorité et comme résolveur récursif.
 
 Malgré que sa configuration ne soit pas des plus simple, BIND permet donc d'effectuer toutes les demandes du client et c'est pour cela qu'il a été choisi.
+
+# Éléments de configuration 
+ * Création/configuration du conteneur Docker.
+ * Installation et configuration de BIND9.
+ * Configuration du SOA externe (avec BIND9).
+ * Configuration du fichier de zone.
