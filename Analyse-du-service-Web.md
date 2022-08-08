@@ -7,6 +7,7 @@ L'entreprise a besoin de 2 sites web "publics" destinés à ses clients:
 * Un site web b2b dynamique, en PHP interagissant avec une base de données MySQL pour la vente de jouets aux revendeurs (b2b.woodytoys.be).
 
 Un service web doit alors être mis en place afin de rendre accessibles des 2 sites web.
+Une service de base de données doit également être implémenté afin de stocker certaines données du site de b2b.
 
 # Identification et comparaison des solutions possibles
 
