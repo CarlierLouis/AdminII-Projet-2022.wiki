@@ -16,6 +16,12 @@ Une service de base de données doit également être implémenté afin de stock
 
 ## Quel service Web choisir ?
 
+1. **Apache**
+
+2. **NGINX**
+
+3. **lighttpd**
+
 ### Comparatif des solutions envisagées:
 
 
@@ -23,7 +29,7 @@ Une service de base de données doit également être implémenté afin de stock
 |  :---------------: | :---------------: | :---------------: |  :---------------: | :---------------: |
 | Apache  | X | X | X | + Très populaire et complet |
 | NGINX  | X | X |  | + Rapide |
-| lighttpd   |  X | | X | + Léger |
+| lighttpd   |   | X | X | + Léger |
 
 # Justification du choix effectué
 
