@@ -19,7 +19,7 @@
 
 ### Comparatif des solutions envisagées:
 
-| DNS | Serveur autoritaire | Résolveur récursif | Sécurisation | Documentation | OS supportés | Facilité de configuration |
+| | Serveur autoritaire | Résolveur récursif | Sécurisation | Documentation | OS supportés | Facilité de configuration |
 | :---------------: | :---------------: | :---------------: | :---------------: | :---------------: | :---------------: | :---------------: |
 | BIND | Oui | Oui |  | X | X | |
 | CoreDNS | Non | Oui | | | | |
