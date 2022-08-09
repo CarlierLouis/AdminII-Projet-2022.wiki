@@ -35,7 +35,7 @@ Une service de base de données doit également être implémenté afin de stock
 
 ## Apache
 
-J'ai choisi d'utiliser le serveur web Apache car il est très populaire, très performent et sa documentation est complète.
+J'ai choisi d'utiliser le serveur web Apache car il est très populaire, très performent et sa documentation est la plus complète des 3 choix analysés.
 
 De plus, la flexibilité de configuration de Apache est un point fort, notamment vis à vis de sa gestion des modules, plus particulièrement pour celui de PHP dont l'utilisation et la configuration est plus complexe avec NGINX ou lighttpd.
 
