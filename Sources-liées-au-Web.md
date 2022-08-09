@@ -2,6 +2,8 @@
 
 * [Qu’est ce qu’Apache ? Une description complète du Serveur Web Apache](https://www.hostinger.fr/tutoriels/quest-ce-quapache-serveur-web-apache)
 
+* [NGINX](https://fr.wikipedia.org/wiki/NGINX)
+
 * [Apache Fichiers de configuration](https://httpd.apache.org/docs/2.4/fr/configuring.html)
 
 * [Mettre en place un serveur Web : Apache](https://www.youtube.com/watch?v=arVwa7jvp5M)
