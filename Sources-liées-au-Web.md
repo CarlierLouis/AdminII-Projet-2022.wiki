@@ -1,13 +1,20 @@
 > ### _Carlier Louis_
 
-*
+* [Apache Fichiers de configuration](https://httpd.apache.org/docs/2.4/fr/configuring.html)
 
-*
+* [Mettre en place un serveur Web : Apache](https://www.youtube.com/watch?v=arVwa7jvp5M)
 
-*
+* [a2ensite](https://manpages.debian.org/jessie/apache2/a2ensite.8.en.html)
 
-*
+* [Solution Syntax error on line 80 of /etc/apache2/apache2.conf: DefaultRuntimeDir must be a valid directory, absolute or relative to ServerRoot](https://ixnfo.com/en/solution-syntax-error-on-line-80-of-etc-apache2-apache2-conf-defaultruntimedir-must-be-a-valid-directory-absolute-or-relative-to-serverroot.html)
 
-*
+* [Ubuntu Apache2 DefaultRuntimeDir doit être un répertoire valide, absolu ou relatif à ServerRoot](https://qastack.fr/ubuntu/927355/ubuntu-apache2-defaultruntimedir-must-be-a-valid-directory-absolute-or-relative)
 
-*
+* [Comment sécuriser Apache avec Let's Encrypt sur Ubuntu](https://www.digitalocean.com/community/tutorials/how-to-secure-apache-with-let-s-encrypt-on-ubuntu-20-04-fr)
+
+
+* [MySQL Official Image](https://hub.docker.com/_/mysql)
+
+* [Maîtriser MySQL en CLI](https://buzut.net/maitrisez-mysql-en-cli/)
+
+* [Fix – MySQL ERROR 1819 (HY000): Your password does not satisfy the current policy requirements](https://ostechnix.com/fix-mysql-error-1819-hy000-your-password-does-not-satisfy-the-current-policy-requirements/)
