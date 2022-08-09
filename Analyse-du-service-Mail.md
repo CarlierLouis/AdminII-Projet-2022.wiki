@@ -4,8 +4,6 @@
 
 Dans le cadre de ce projet, nous avons besoin d'une installation de différents services permettant le lien entre un client externe (ou interne) avec un autre client interne à l'entreprise. Pour ce faire, un DNS doit être mis en place, un service SMTP ainsi qu'un service POP3/IMAP. Le service DNS est géré dans les sections "DNS". 
 
-Il faut implémenter une adresse contact@MES-B1.ephec-ti.be.
-
 Le service mail fournit une adresse mail à chacun des employés sous la forme de nom.prenom@woodytoys.be. Deux adresses sont les références pour l'entreprise :
 
 * contact@woodytoys.be qui est l'adresse du secrétariat.
