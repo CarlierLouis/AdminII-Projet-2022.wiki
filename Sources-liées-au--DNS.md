@@ -9,3 +9,5 @@
 * [BIND9](https://doc.ubuntu-fr.org/bind9)
 
 * [Fichiers de zone](http://web.mit.edu/rhel-doc/4/RH-DOCS/rhel-rg-fr-4/s1-bind-zone.html)
+
+* [How To Start / Stop / Restart / Enable / Reload The Bind (Named) DNS Service In Linux](https://www.2daygeek.com/start-stop-restart-enable-reload-bind-dns-named-server-service-in-linux/)
