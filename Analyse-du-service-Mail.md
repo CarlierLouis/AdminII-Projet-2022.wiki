@@ -17,9 +17,9 @@ Les employés peuvent avoir accès à leurs mail via un client mails dans l'entr
 
 Premièrement, avant de définir quels serveurs et services sont les plus intéressants à utiliser pour notre cas de figure, voici les différents protocoles liés au service Mail que nous allons utiliser:
 
-* IMAP:
+* IMAP: Le protocole IMAP permet de stocker les e-mails et les pièces jointes sur le serveur de messagerie. Il a l'avantage de permettre de stocker les messages sur le serveur et d'y accéder depuis différentes interfaces. Avec IMAP, tous les dossiers de la boite e-mail sont synchronisées.
 
-* POP3:
+* POP3: Il permet de récupérer les messages depuis le serveur puis de les supprimer, ou de pouvoir les y laisser pour une certaine durée. L’accès POP3 est simple et rapide, mais moins flexible que l'IMAP. Seule la boite de réception est synchronisée.
 
 * SMTP:
 
