@@ -27,6 +27,10 @@ Premièrement, avant de définir quels serveurs et services sont les plus intér
 
 ### 1) Pour IMAP et POP3
 
+1. **Dovecot**: Il est un serveur IMAP et POP3 pour les systèmes d'exploitation Unix et dérivés, conçu avec comme premier but la sécurité. En juillet 2014, Dovecot était le leader mondial des serveurs IMAP avec près de trois millions de machines, soit 57,16 % du marché.Dovecot convient tant pour des petites que pour des grandes structures. Rapide, simple à installer, il ne nécessite pas une charge d'administration extraordinaire et utilise très peu de mémoire.
+
+2. **Courier Mail Server**: Il est un serveur "mail transfer agent" (MTA) qui fournit des services SMTP , IMAP , POP3 , SMAP , webmail. Il est surtout connu pour son composant serveur IMAP.
+
 ### Comparatif des solutions envisagées:
 
 ### 2) Pour SMTP
