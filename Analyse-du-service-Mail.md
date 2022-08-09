@@ -21,7 +21,7 @@ Premièrement, avant de définir quels serveurs et services sont les plus intér
 
 * POP3: Il permet de récupérer les messages depuis le serveur puis de les supprimer, ou de pouvoir les y laisser pour une certaine durée. L’accès POP3 est simple et rapide, mais moins flexible que l'IMAP. Seule la boite de réception est synchronisée avec ce protocole (pas les dossiers spam, messages envoyés ou messages supprimés par exemple).
 
-* SMTP: Simple Mail Transfer Protocol est un protocole de communication utilisé pour transférer le courrier électronique vers les serveurs de messagerie électronique. SMTP est un protocole assez simple, 
+* SMTP: Simple Mail Transfer Protocol est un protocole de communication utilisé pour transférer le courrier électronique vers les serveurs de messagerie électronique. Le fonctionnement de SMTP est assez simple: Premièrement on spécifie l’expéditeur puis le ou les destinataires du message, ensuite on vérifie leurs existences et pour finir on transfère le corps du message.
 
 ## Quel services Mail choisir ?
 
