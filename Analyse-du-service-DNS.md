@@ -42,3 +42,7 @@ Malgré que sa configuration ne soit pas des plus simple, BIND permet donc d'eff
  * Configuration de BIND9.
  * Configuration du SOA externe (avec BIND9).
  * Configuration du fichier de zone.
+
+<br>
+
+# → [Sources](https://github.com/CarlierLouis/AdminII-Projet-2022/wiki/Sources-li%C3%A9es-au--DNS)
