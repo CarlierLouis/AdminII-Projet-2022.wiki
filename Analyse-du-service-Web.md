@@ -48,3 +48,7 @@ En conclusion Apache est totalement adéquat dans le cas de figure de la configu
 * Configuration de Apache et des _Virtual Hosts_.
 * Configuration de MySQL (création db + tables).
 * Élaboration des fichiers HTML et PHP pour les 2 sites + liaison avec la base de données.
+
+<br>
+
+# → [Sources](https://github.com/CarlierLouis/AdminII-Projet-2022/wiki/Sources-li%C3%A9es-au-Web)
