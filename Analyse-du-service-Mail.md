@@ -15,7 +15,21 @@ Les employés peuvent avoir accès à leurs mail via un client mails dans l'entr
 
 # Identification et comparaison des solutions possibles
 
-## Quel service Mail choisir ?
+Premièrement, avant de définir quels serveurs et services sont les plus intéressants à utiliser pour notre cas de figure, voici les différents protocoles liés au service Mail que nous allons utiliser:
+
+* IMAP:
+
+* POP3:
+
+* SMTP:
+
+## Quel services Mail choisir ?
+
+### 1) Pour IMAP et POP3
+
+### Comparatif des solutions envisagées:
+
+### 2) Pour SMTP
 
 ### Comparatif des solutions envisagées:
 
