@@ -16,11 +16,11 @@ Une service de base de données doit également être implémenté afin de stock
 
 ## Quel service Web choisir ?
 
-1. **Apache**
+1. **Apache**: Il est un logiciel de serveur web gratuit et open-source qui alimente environ 46% des sites web  à travers le monde. Apache est conçu pour prendre en charge de nombreux modules lui donnant des fonctionnalités supplémentaires. Les possibilités de configuration d'Apache sont une fonctionnalité phare.
 
-2. **NGINX**
+2. **NGINX**: Il est un logiciel libre de serveur Web ainsi qu'un proxy inverse. C'est depuis avril 2019, le serveur web le plus utilisé au monde. NGINX est très modulaire : un noyau minimal et de nombreux modules, venant compléter les fonctions de base.
 
-3. **lighttpd**
+3. **lighttpd**: lighttpd est un logiciel de serveur Web sécurisé, rapide et flexible. C'est un logiciel libre écrit en C. Sa rapidité vient du fait qu'il a une plus petite empreinte mémoire que d'autres serveurs HTTP ainsi qu'une gestion intelligente de la charge CPU.
 
 ### Comparatif des solutions envisagées:
 
