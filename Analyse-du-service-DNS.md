@@ -29,7 +29,7 @@
 # Justification du choix effectué
 
 ## BIND9 (dernière version de BIND)
-J'ai choisi choisi d'utiliser ce serveur DNS car il est le plus utilisé sur internet (80% DNS monde), spécialement sur les systèmes de type UNIX.
+J'ai choisi d'utiliser ce serveur DNS car il est le plus utilisé sur internet (80% DNS monde), spécialement sur les systèmes de type UNIX.
 Il possède en conséquent une communauté ainsi qu'une documentation importante, ce qui est utile pour le travail demandé et la configuration des services à implémenter.
 De plus BIND est très flexible et peu être installé et utilisé sur de nombreux systèmes d'exploitation.
 Ce DNS est également très stable, peut être utilisé à la fois comme serveur faisant autorité et comme résolveur récursif.
