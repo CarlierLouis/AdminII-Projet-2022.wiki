@@ -16,10 +16,9 @@
 
 * [Postfix](http://www.postfix.org/start.html)
 
-* 
+* [Dovecot](https://www.dovecot.org/)
+ 
+* [Linux Mail Server Software- A Comparison of Popular Mail Transfer Agents](https://linuxconsultant.info/tutorials/linux-mail-server-software.html#:~:text=Postfix%20is%20possibly%20the%20fastest,for%20instance%20Sendmail%20or%20Exim)
 
-*
+* [Installer un serveur de mail avec Postfix, Dovecot et Rainloop](https://mondedie.fr/d/5750-tuto-installer-un-serveur-de-mail-avec-postfix-dovecot-et-rainloop)
 
-*
-
-*
