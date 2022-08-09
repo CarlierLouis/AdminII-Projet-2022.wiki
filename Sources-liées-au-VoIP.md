@@ -9,3 +9,9 @@
 * [Alternatives to Asterisk](https://www.voip-info.org/asterisk-alternatives/)
 
 * [3CX](https://alternativeto.net/software/3cxphone/about/)
+
+* [FreePBX](https://en.wikipedia.org/wiki/FreePBX)
+
+* [Elastix](https://en.wikipedia.org/wiki/Elastix)
+
+* [Asterisk vs FreePBX ](https://www.sangoma.com/blog/asterisk-freepbx-difference/)
