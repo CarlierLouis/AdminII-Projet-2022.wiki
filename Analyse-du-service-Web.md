@@ -33,6 +33,12 @@ Une service de base de données doit également être implémenté afin de stock
 
 # Justification du choix effectué
 
+## Apache
+
+J'ai choisi d'utiliser le serveur web Apache car il est très populaire et sa documentation est complète.
+
+ De plus, la flexibilité de configuration de Apache est un point fort, et notamment vis à vis du module pour l'utilisation de PHP dont l'utilisation et la configuration est plus complexe avec NGINX ou lighttpd.
+
 # Éléments de configuration
 
 * Création/configuration des conteneurs Docker pour le service web ainsi que pour la base de données.
