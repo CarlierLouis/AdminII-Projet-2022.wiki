@@ -14,6 +14,17 @@ Une service de base de données doit également être implémenté afin de stock
 
 # Identification et comparaison des solutions possibles
 
+## Quel service Web choisir ?
+
+### Comparatif des solutions envisagées:
+
+
+|  | Documentation | Facilité de configuration | Configuration avec PHP | |
+|  :---------------: | :---------------: | :---------------: |  :---------------: | :---------------: |
+| Apache  | X | X | X | + Très populaire et complet |
+| NGINX  | X | X |  | + Rapide |
+| lighttpd   |  X | | X | + Léger |
+
 # Justification du choix effectué
 
 # Éléments de configuration
