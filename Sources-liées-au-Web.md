@@ -4,6 +4,8 @@
 
 * [NGINX](https://fr.wikipedia.org/wiki/NGINX)
 
+* [lighttpd](https://fr.wikipedia.org/wiki/Lighttpd)
+
 * [Apache Fichiers de configuration](https://httpd.apache.org/docs/2.4/fr/configuring.html)
 
 * [Mettre en place un serveur Web : Apache](https://www.youtube.com/watch?v=arVwa7jvp5M)
