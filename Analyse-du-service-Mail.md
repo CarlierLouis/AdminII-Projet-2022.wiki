@@ -40,6 +40,11 @@ Premièrement, avant de définir quels serveurs et services sont les plus intér
 
 3. **Exim**: Il est un MTA utilisé sur de nombreux systèmes de type UNIX. Basé au départ sur smail, il a largement évolué pour devenir l'un des serveurs de messagerie électronique les plus flexibles et robustes.
 
+<br>
+<hr>
+
+Voici un [Tableau comparatif  très complets des serveurs mail](https://en.wikipedia.org/wiki/Comparison_of_mail_servers) afin d'avoir une vision comparative très large de toute les solutions possibles.
+
 
 # Justification du choix effectué
 
