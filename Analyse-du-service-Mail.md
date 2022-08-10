@@ -29,17 +29,17 @@ Premièrement, avant de définir quels serveurs et services sont les plus intér
 
 1. **Dovecot**: Il est un serveur IMAP et POP3 pour les systèmes d'exploitation Unix et dérivés, conçu avec comme premier but la sécurité. En juillet 2014, Dovecot était le leader mondial des serveurs IMAP avec près de trois millions de machines, soit 57,16 % du marché.Dovecot convient tant pour des petites que pour des grandes structures. Rapide, simple à installer, il ne nécessite pas une charge d'administration extraordinaire et utilise très peu de mémoire.
 
-2. **Courier Mail Server**: Il est un serveur "mail transfer agent" (MTA) qui fournit des services SMTP , IMAP , POP3 , SMAP , webmail. Il est surtout connu pour son composant serveur IMAP.
+2. **Courier Mail Server**: Il est un serveur "mail transfer agent" (MTA) ou serveur de messagerie électronique en français qui fournit des services SMTP , IMAP , POP3 , SMAP , webmail. Il est surtout connu pour son composant serveur IMAP.
 
 ### Comparatif des solutions envisagées:
 
 ### B) Pour SMTP
 
-1. **Sendmail**
+1. **Sendmail**: Il est un serveur de messagerie électronique open source. Il se charge de la livraison et de l'envoi de courriers électroniques. Sendmail est très flexible et supporte un large éventail de moyens de transfert et de livraison de courriers électroniques, incluant le SMTP.
 
-2. **Postfix**
+2. **Postfix**: Il est un serveur de messagerie électronique et un logiciel libre. Il se charge de la livraison de courriers électroniques et a été conçu comme une alternative plus rapide, plus facile à administrer et plus sécurisée que l'historique Sendmail.
 
-3.
+3. **Exim**: Il est un MTA utilisé sur de nombreux systèmes de type UNIX. Basé au départ sur smail, il a largement évolué pour devenir l'un des serveurs de messagerie électronique les plus flexibles et robustes.
 
 
 
