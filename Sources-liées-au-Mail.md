@@ -2,7 +2,7 @@
 
 * [Différences entre IMAP et POP3](https://support.mozilla.org/fr/kb/differences-imap-pop3#:~:text=IMAP%20et%20POP3%20sont%20des,sont%20conserv%C3%A9s%20sur%20le%20serveur.&text=POP3%20%3A%20les%20nouveaux%20messages%20entrants,de%20r%C3%A9ception)
 
-* [Liste de serveurs de mai](https://fr.wikipedia.org/wiki/Liste_de_serveurs_de_mail)
+* [Liste de serveurs de mail](https://fr.wikipedia.org/wiki/Liste_de_serveurs_de_mail)
 
 * [Comparison of mail servers](https://en.wikipedia.org/wiki/Comparison_of_mail_servers)
 
