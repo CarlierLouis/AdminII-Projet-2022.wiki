@@ -31,12 +31,6 @@ Premièrement, avant de définir quels serveurs et services sont les plus intér
 
 2. **Courier Mail Server**: Il est un serveur "mail transfer agent" (MTA) ou serveur de messagerie électronique en français qui fournit des services SMTP, IMAP , POP3 , SMAP , webmail. Il est surtout connu pour son composant serveur IMAP.
 
-### Comparatif des solutions envisagées:
-
-| | | | | |  | |
-| :---------------: | :---------------: | :---------------: | :---------------: | :---------------: | :---------------: | :---------------: |
-| Dovecot | | |  |  |  | |
-| Courier Mail Server| | | | | | |
 
 ### B) Pour SMTP
 
@@ -45,16 +39,6 @@ Premièrement, avant de définir quels serveurs et services sont les plus intér
 2. **Postfix**: Il est un serveur de messagerie électronique et un logiciel libre. Il se charge de la livraison de courriers électroniques et a été conçu comme une alternative plus rapide, plus facile à administrer et plus sécurisée que l'historique Sendmail.
 
 3. **Exim**: Il est un MTA utilisé sur de nombreux systèmes de type UNIX. Basé au départ sur smail, il a largement évolué pour devenir l'un des serveurs de messagerie électronique les plus flexibles et robustes.
-
-
-
-### Comparatif des solutions envisagées:
-
-| | | | | |  | |
-| :---------------: | :---------------: | :---------------: | :---------------: | :---------------: | :---------------: | :---------------: |
-| Sendmail | | |  |  |  | |
-| Postfix | | | | | | |
-| Exim | | | | | | |
 
 
 # Justification du choix effectué
