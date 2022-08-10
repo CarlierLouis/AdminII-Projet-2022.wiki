@@ -68,14 +68,14 @@ Deuxièmement, concernant la partie SMTP, j'ai choisi Postfix car il est l'outil
 
 # Éléments de configuration
 
- * Installation de Postfix (pour l'envoi des mails)
- * Installation de Dovecot (pour la réception des mails)
- * Configuration de Postfix
- * Configuration de Dovecot
- * Création des mails de références (contact et b2b)
- * Création des mails pour les employés
- * Accès possible au mail depuis l'intérieur du réseau
- * Accès possible au mail depuis l'extérieur du réseau
+ * Installation de Postfix (pour l'envoi des mails).
+ * Installation de Dovecot (pour la réception des mails).
+ * Configuration de Postfix.
+ * Configuration de Dovecot.
+ * Création des mails de références (contact et b2b)..
+ * Création des mails pour les employés.
+ * Accès possible au mail depuis l'intérieur du réseau.
+ * Accès possible au mail depuis l'extérieur du réseau.
 
 <br>
 
