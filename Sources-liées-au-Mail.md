@@ -4,6 +4,8 @@
 
 * [Liste de serveurs de mai](https://fr.wikipedia.org/wiki/Liste_de_serveurs_de_mail)
 
+* [Comparison of mail servers](https://en.wikipedia.org/wiki/Comparison_of_mail_servers)
+
 * [Simple Mail Transfer Protocol](https://fr.wikipedia.org/wiki/Simple_Mail_Transfer_Protocol)
 
 * [Courier Mail Server  vs  Dovecot](https://stackshare.io/stackups/courier-mail-server-vs-dovecot)
