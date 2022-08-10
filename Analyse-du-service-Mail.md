@@ -43,7 +43,7 @@ Premièrement, avant de définir quels serveurs et services sont les plus intér
 <br>
 <hr>
 
-Voici un [tableau comparatif  très complets des serveurs mail](https://en.wikipedia.org/wiki/Comparison_of_mail_servers) afin d'avoir une vision comparative très large de toute les solutions possibles.
+Voici un [tableau comparatif  très complets des serveurs mail](https://en.wikipedia.org/wiki/Comparison_of_mail_servers) afin d'avoir une vision très large de toute les solutions possibles.
 
 
 # Justification du choix effectué
