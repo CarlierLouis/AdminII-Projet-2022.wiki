@@ -33,6 +33,11 @@ Premièrement, avant de définir quels serveurs et services sont les plus intér
 
 ### Comparatif des solutions envisagées:
 
+| | | | | |  | |
+| :---------------: | :---------------: | :---------------: | :---------------: | :---------------: | :---------------: | :---------------: |
+| Dovecot | | |  |  |  | |
+| Courier Mail Server| | | | | | |
+
 ### B) Pour SMTP
 
 1. **Sendmail**: Il est un serveur de messagerie électronique open source. Il se charge de la livraison et de l'envoi de courriers électroniques. Sendmail est très flexible et supporte un large éventail de moyens de transfert et de livraison de courriers électroniques, incluant le SMTP.
@@ -44,6 +49,13 @@ Premièrement, avant de définir quels serveurs et services sont les plus intér
 
 
 ### Comparatif des solutions envisagées:
+
+| | | | | |  | |
+| :---------------: | :---------------: | :---------------: | :---------------: | :---------------: | :---------------: | :---------------: |
+| Sendmail | | |  |  |  | |
+| Postfix | | | | | | |
+| Exim | | | | | | |
+
 
 # Justification du choix effectué
 
