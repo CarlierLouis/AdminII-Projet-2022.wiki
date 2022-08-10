@@ -61,7 +61,9 @@ Premièrement, avant de définir quels serveurs et services sont les plus intér
 
 ## Dovecot et Postfix
 
+Premièrement, j'ai choisi Dovecot, les premier arguments sont sa popularité, sa gratuité ainsi que sa sécurité. Ensuite il comprend plusieurs protocoles dont SSL, ce qui permet une meilleure fiabilité générale. Il est également très complet et simple à mettre en place. Pour finir, son site internet est très bien fait et comporte beaucoup de documentation.
 
+Deuxièmement, concernant la partie SMTP, j'ai choisi Postfix car il est l'outil intégré à Dovecot et est également très largement utilisé. En effet l'implémentation et l'utilisation de ce serveur est rendue plus facile grâce à sa documentation ainsi qu'a la grande communauté l'utilisant. Enfin, le dernier argument est sa forte sécurisation, ce qui n'est pas négligeable surtout pour un entreprise.
 
 
 # Éléments de configuration
