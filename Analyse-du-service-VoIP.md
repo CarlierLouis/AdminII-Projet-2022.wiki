@@ -42,7 +42,15 @@
 
 # Identification et comparaison des solutions possibles
 
-## Quel service de VoIP choisir ?
+## Quel service de VoIP choisir ?*
+
+1. **Asterisk**: Il est un autocommutateur téléphonique privé (PABX) libre et propriétaire pour systèmes GNU/Linux. Il permet, entre autres, la messagerie vocale, les files d'attente, les agents d'appels, les musiques d'attente et les mises en garde d'appels ainsi que la distribution des appels.
+
+2. **Elastix**: Il est un logiciel de serveur de communications unifiées qui regroupe les fonctionnalités de PBX IP, de messagerie électronique, de messagerie instantanée, de télécopie et de collaboration. Il dispose d'une interface Web et comprend des fonctionnalités telles qu'un logiciel de centre d'appels avec numérotation prédictive.
+
+1. **3CX**: Il est le système téléphonique d' autocommutateur privé (PBX). 3CX est basé sur la norme SIP et permet aux extensions de passer des appels via le réseau téléphonique public commuté ou via les services VoIP sur site, dans le cloud ou via un service cloud détenu et exploité par la société 3CX. Le système téléphonique 3CX est disponible pour Windows , Linux , Raspberry Pi et prend en charge les téléphones logiciels/matériels SIP standard, les services VoIP, la télécopie, les réunions vocales et Web, ainsi que les lignes téléphoniques PSTN traditionnelles.
+
+4. **FreePBX**: Il est une interface GUI open source basée sur le Web qui gère Asterisk. Il s'agit d'un composant de FreePBX Distro , qui est un système Linux géré de manière indépendante dérivé du code source de la distribution CentOS , avec Asterisk préinstallé. FreePBX est une communauté de développeurs et de contributeurs qui consacrent leur travail à rendre les logiciels de systèmes téléphoniques compliqués faciles à utiliser et fonctionnels.
 
 ### Comparatif des solutions envisagées:
 
