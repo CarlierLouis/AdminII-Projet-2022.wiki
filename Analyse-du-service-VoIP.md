@@ -73,6 +73,22 @@ Astérix permet également les vidéo-conférences, la messagerie instantanée, 
 
 Il convient donc parfaitement aux attentes du client. 
 
+# Plan de numérotation
+
+| Département | Numéro | 
+| :---------------: | :---------------: |
+| Direction | 100 | 
+| Secrétariat | 200 |  
+| Comptabilité| 300 | 
+| Comptabilité (bureau 1)| 301 |  
+| Comptabilité (bureau 2)| 302 |  
+| Commerciaux | 400 | 
+| Ouvriers | 500 |  
+| Atelier ("Ouvrier 1") | 501 | 
+| Hangar ("Ouvrier 2") |502 | 
+
+
+
 # Éléments de configuration
 
 <br>
