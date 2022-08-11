@@ -46,6 +46,14 @@
 
 ### Comparatif des solutions envisagées:
 
+| | Documentation | GUI config | Gratuit | Chat| Video | Application mobile |
+| :---------------: | :---------------: | :---------------: | :---------------: | :---------------: | :---------------: | :---------------: |
+| Asterisk | X  | X |  X | X | X |X |
+| Elastix| | X | |X |X |X |
+| 3CX  | | X | X  |X | X| X |
+| FreePBX | |X  | X|X  | X| X|
+
+
 # Justification du choix effectué
 
 # Éléments de configuration
