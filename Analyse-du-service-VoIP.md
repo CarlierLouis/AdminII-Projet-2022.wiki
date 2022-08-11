@@ -91,6 +91,22 @@ Il convient donc parfaitement aux attentes du client.
 
 # Éléments de configuration
 
+* Création/configuration du conteneur Docker.
+
+* Installation de Astérisk.
+
+* Configuration de sip.conf.
+
+* Configuration de users.conf.
+
+* Configuration de extensions.conf
+
+* Configuration  de voicemail.conf.
+
+*  Liaisons entre les différents départements.
+
+* Accès possible au service depuis l'extérieur du réseau.
+
 <br>
 
 # → [Sources](https://github.com/CarlierLouis/AdminII-Projet-2022/wiki/Sources-li%C3%A9es-au-VoIP)
