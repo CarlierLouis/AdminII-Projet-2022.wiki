@@ -42,7 +42,7 @@
 
 # Identification et comparaison des solutions possibles
 
-## Quel service de VoIP choisir ?*
+## Quel service de VoIP choisir ?
 
 1. **Asterisk**: Il est un autocommutateur téléphonique privé (PABX) libre et propriétaire pour systèmes GNU/Linux. Il permet, entre autres, la messagerie vocale, les files d'attente, les agents d'appels, les musiques d'attente et les mises en garde d'appels ainsi que la distribution des appels.
 
@@ -63,6 +63,15 @@
 
 
 # Justification du choix effectué
+
+J'ai choisi d'utiliser le logiciel Asterisk, premièrement car il est gratuit, très populaire et bien documenté. 
+ 
+
+Il possède à la fois des fonctionnalités PBX classiques ainsi que des fonctionnalités plus poussées telles que les transferts d'appels, la mise en attentes d'appels, etc.  
+
+Astérix permet également les vidéo-conférences, la messagerie instantanée, la conversion de synthèse vocale et pleins d'autres fonctionnalités, ce qui le rend très complet et permet de combler tous les besoins pour ce projet.
+
+Il convient donc parfaitement aux attentes du client. 
 
 # Éléments de configuration
 
