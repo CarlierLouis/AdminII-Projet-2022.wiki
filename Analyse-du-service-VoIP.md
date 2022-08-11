@@ -84,8 +84,8 @@ Il convient donc parfaitement aux attentes du client.
 | Comptabilité (bureau 2)| 302 |  
 | Commerciaux | 400 | 
 | Ouvriers | 500 |  
-| Atelier ("Ouvrier 1") | 501 | 
-| Hangar ("Ouvrier 2") |502 | 
+| Atelier  | 501 | 
+| Hangar  |502 | 
 
 
 
