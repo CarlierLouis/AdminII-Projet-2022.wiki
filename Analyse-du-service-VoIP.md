@@ -6,6 +6,7 @@
 
 * L’adresse de contact de l'entreprise est contact@woodytoys.be et les appels doivent aboutir sur le poste de la secrétaire.
 
+
 #### La communication doit être assuré pour les employés à l'intérieur de l'entreprise mais également depuis l'extérieur.
 
 * Les ouvriers doivent disposer d'un système de téléphonie IP dans l'atelier et dans le hangar afin de rendre possible la communication avec les autres départements de l'entreprise.
@@ -17,6 +18,25 @@
 * Le service commercial (composé d'un seul bureau), doit pouvoir joindre l’extérieur et tout le monde en interne à l’exception du directeur. Ils doivent disposer de smartphones avec lesquels téléphoner en déplacement.
 
 * La direction doit pouvoir contacter l’extérieur et tous mes services en interne. La direction n'est pas joignable directement, la secrétaire doit servir de "passerelle" afin de faire transiter les appels au numéro de la direction.
+
+
+#### Une boite vocale doit être mise en place pour les employés.
+
+<br>
+
+#### _Dans le cadre de la fusion entre l'entreprise du client avec un autre entreprise concurrente_
+
+* Une fusion doit être faite entre les 2 plans d'adressages, en effectuant le minimum de changement possible.
+
+* Les 2 serveurs doivent être configurés de la sorte qu'ils puissent communiquer en suivant le nouveau plan d'adressage. 
+
+<br>
+
+#### _Fonctionnalités secondaires_
+
+* Configuration d'un système de visio-conférence.
+
+* L' utilisation possible de téléphones ou de passerelles SIP vers la téléphonie classique.
 
 
 
