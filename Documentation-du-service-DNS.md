@@ -9,7 +9,7 @@
     |
     --bind
         |--named.conf
-        |--l1-1.ephec-ti.be
+        |--mes-b3.ephec-ti.be
 ```
 
 Dans le fichier named.conf se trouve la configuration du serveur.
