@@ -1,6 +1,7 @@
 > ### _Carlier Louis_
 
 # Organisation
+Pour la gestion du service web, tous les fichiers sont regroupés dans un dossier "Web public". Dans celui-ci se trouve le fichier de configuration général d'apache, un dossier "www" contenant les codes html/php des 2 sites webs ainsi qu'un dossier "site-available" contenant les configurations pour les "hôtes virtuels" des 2 sites.
 
 
 # Etat d'avancement / de fonctionnement du service
