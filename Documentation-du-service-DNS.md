@@ -40,19 +40,19 @@ EXPOSE 53/tcp
 CMD ["named","-g"]
 ```
 
-Afin de créer l'image à partir du conteneur dans le fichier courant, nous utilisons la commande suivante :
+Afin de créer l'image à partir du conteneur dans le fichier courant, il faut utiliser la commande suivante :
 ```bash
 sudo docker build -t soaimg -f Dockerfile .
 
 ```
 
-Et nous démarrons le conteneur sur base de l'image que nous venons de créer et en ouvrant les ports TCP et UDP :
+Pour démarrer le conteneur docker avec l'image créée:
 ```bash
 sudo docker run -d --name soa -p 53:53/udp soaimg:latest
 ```
 
 ### Configuration du serveur ainsi que de son nom de zone externe
-La configuration du DNS n'est pas la plus complexe et tout peut tenir dans le fichier named.conf car la demande en configuration est petite. Dans le cas inverse nous aurions utilisé plusieurs fichiers.
+La configuration du DNS n'est pas la plus complexe et tout peut tenir dans le fichier named.conf car la demande en configuration est petite. Dans le cas inverse plusieurs fichiers auraient pu être utilisés.
 ```bash
 options {
 	directory "/var/cache/bind";
@@ -121,7 +121,7 @@ _sip._tcp		86400		IN	SRV		10		100		5060		voip.mes-b3.ephec-ti.be.
 _sip._udp		86400		IN	SRV		10		100		5060		voip.mes-b3.ephec-ti.be.
 ```
 
-Ici, nous avons configuré le nom de domaine "mes-b3.ephec-ti.be" aux différents services du projet : mail, VoIP, Web. La configuration du nom de domaine pour la VoIP n'est pas nécessaire dans notre cas vu que nous ne travaillons pas dessus. Dans le cas professionnel, nous ne l'aurions pas configuré.
+Ici, j'ai configuré le nom de domaine "mes-b3.ephec-ti.be" aux différents services du projet : mail, VoIP, Web.
 
 ### Comment modifier une configuration ?
 Si on souhaite modifier la configuration du DNS, il suffit simplement de le modifier, d'enregistrer les changements et de relancer le service afin que les modifications soient bien prises en compte.<br>
@@ -144,29 +144,29 @@ Après il suffit de remettre les fichiers copiés.
 
 # Informations nécessaires pour le Troubleshooting
 Dans le cas ou un problème survient, il faut vérifier les fichiers de logs ou alors exécuter des commandes spécifiques en fonction du cas.<br>
-Premièrement si nous changeons la configuration des fichiers nous devons vérifier la bonne configuration de ceux-ci :
+Premièrement si on change la configuration des fichiers, il faut vérifier la bonne configuration de ceux-ci :
 ```bash
 named-checkconf //Vérifie le fichier de configuration named.conf
 named-checkzone mes-b3.ephec-ti.be mes-b3.ephec-ti.be //Vérifie si le fichier de zone mes-b3.ephec-ti.be donne comme nom de domaine mes-b3.ephec-ti.be
 ```
 
-Deuxièmement, si nous n'avons rien modifié nous pouvons vérifier les logs du serveur depuis l'extérieur du conteneur :
+Deuxièmement, si rien n'a été modifié, on peut vérifier les logs du serveur depuis l'extérieur du conteneur :
 ```bash
 docker log <nom du conteneur>
 ```
 
-Et enfin nous pouvons regarder dans les fichier de logs du conteneur :
+Et enfin, on peut regarder dans les fichier de logs du conteneur :
 ```bash
 /var/log/bind/
 ```
 
 # Erreur trouvé lors de la réalisation de ce service
-Lorsque nous configurons le fichier de zone, il ne faut pas oublier d'ajouter un "." à la fin d'un nom de domaine afin d'avertir le fichier que nous souhaitons nommer un nouveau nom. Cela entraîne une confusion du serveur et peut doubler le nom de domaine.<br> 
+Lorsque on configure le fichier de zone, il ne faut pas oublier d'ajouter un "." à la fin d'un nom de domaine afin d'avertir le fichier que nous souhaitons nommer un nouveau nom. Cela entraîne une confusion du serveur et peut doubler le nom de domaine.<br> 
 Exemple:
 ```bash
-;$ORIGIN mes-b3.ephec-ti.be
+$ORIGIN mes-b3.ephec-ti.be
 $ $TTL 604800
 @       IN      SOA     ns.mes-b3.ephec-ti.be. root...
 ```
 
-Nous oublions bien le "." et lors du lancement du service, il pense que le nom de domaine doit être "mes-b3.ephec-ti.be.ns.mes-b3.ephec-ti.be" ce qui est faux.
+Le "." est manquant et lors du lancement du service, il pense que le nom de domaine doit être "mes-b3.ephec-ti.be.ns.mes-b3.ephec-ti.be" ce qui est faux.
