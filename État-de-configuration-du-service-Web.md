@@ -7,6 +7,7 @@ Pour la gestion du service web, tous les fichiers sont regroupés dans un dossie
 # Etat d'avancement / de fonctionnement du service
 Site statique:
 - [x] Le site wwww.mes_b3.ephec-ti.be est disponible
+
 Site dynamique:
 - [x] Le site b2b.mes-b3.ephec-ti.be est disponible
 - [x] Le site b2b.mes-b3.ephec-ti.be fournit une page html/php permettant de visualiser les articles présents dans la base de données ainsi que d'ajouter de nouveaux articles.
