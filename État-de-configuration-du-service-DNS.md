@@ -10,7 +10,13 @@ Le fichier de zone "mes-b3.ephec-ti.be" regroupe toutes les informations et liai
 
 # Etat d'avancement / de fonctionnement du service
 
+Le DNS externe est configuré pour être connecté à tous les appareils d'internet.
 
+Si nous testons sur les différentes parties du projet nous avons:
+- [x] Le sous-réseau mes-b3.ephec-ti.be est accessible
+- [x] Les sites publics www et b2b sont accessibles
+- [x] Le service mail est accessible
+- [x] Le service VoIP est accessible
 
 
 <br><br>
