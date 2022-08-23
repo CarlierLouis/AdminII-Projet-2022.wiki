@@ -65,6 +65,8 @@ Les étapes liées à la mise en place des configurations sont semblables pour t
 
 * Une fois le conteneur lancé, j'accède à celui-ci grâce à la commande ```docker exec -ti <Nom donné au conteneur> bash```, cela me permet de rentrer directement dans les configurations copiées sur le conteneur et de vérifier si tout c'est bien appliqué comme précisé dans le Dockerfile.
 
+* Pour terminer, je vérifie que mon service marche fonctionnellement parlant et je teste son accessibilité pour les cibles spécifiées dans le cahier des charges. 
+
 
 # Organisation du travail 
 
