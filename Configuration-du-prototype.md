@@ -44,7 +44,7 @@ Exemple:
 
 # Workflow utilisé dans la création et la mise en place des configurations
 
-Toutes les configurations 
+
 
 
 # Organisation du travail 
