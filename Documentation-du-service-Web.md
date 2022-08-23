@@ -123,6 +123,6 @@ Par exemple, la commande `netstat -a` affiche toutes les connexions TCP actives 
 Ou encore la commande `netstat -tlnp |grep :[numéro de port]` permet de déterminer le service qui écoute le port choisi.<br><br>
 Ensuite, si on souhaite "tuer" un processus afin de libérer un port et de pouvoir le réallouer, on peut utiliser la commande `kill [numéro de port]`<br>
 
-<br><br>
+<br><br><br>
 
 ## Les éléments de configuration relatifs à la sécurité se trouvent sur la page dédiée du Wiki → [Sécurisation du service Web](https://github.com/CarlierLouis/AdminII-Projet-2022/wiki/S%C3%A9curisation-du-service-Web)
