@@ -15,7 +15,7 @@ L'organisation du wiki est très intuitive:
 * Une sidebar est présente afin de naviguer rapidement entre les différentes sections.
 * Chaque section est définie par le titre du service concerné.
 * Pour chaque service, différentes pages sont présentes (analyse, configuration, documentation, sécurisation ainsi que les sources consultées) en fonction du plan de répartition prévu dans la page "Home".
-* Un schéma global du réseau est également mis en place, celui comprend tous les services présents dans le cahier des charges, même ceux n'ayant pas été réaliser pour ce groupe.
+* Un schéma global du réseau est également présent dans la section "Schémas", celui comprend tous les services présents dans le cahier des charges, même ceux n'ayant pas été réaliser pour ce groupe.
 
 # Organisation du repository GitHub
 
