@@ -11,4 +11,8 @@ Ici le DNS connait deux grandes familles d'attaques:
 
 Le premier consiste à se faire passer pour quelqu'un d'autre afin de récupérer le numéro d'identification DNS. Le second consiste à une redirection du client vers le pirate ou des sites de pishing.
 
+<br> 
+
+Ici, nous allons utiliser le DNSSEC qui est une sécurisation de l'authentification du DNS en créant des clés publiques et des clés privés. Sans les clés privés, les pirates auront plus de difficultés à détourner le DNS.
+
 # Configuration de la sécurisation du DNSSEC
