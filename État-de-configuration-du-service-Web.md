@@ -15,3 +15,7 @@ Site dynamique:
 
 <br><br>
 _Pour plus de précision concernant le fonctionnement du service mis en place, veuillez vous référer à la [documentation.](https://github.com/CarlierLouis/AdminII-Projet-2022/wiki/Documentation-du-service-Web)_
+
+<br>
+
+# → [Sources](https://github.com/CarlierLouis/AdminII-Projet-2022/wiki/Sources-li%C3%A9es-au-Web)
