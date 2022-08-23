@@ -126,3 +126,7 @@ Ensuite, si on souhaite "tuer" un processus afin de libérer un port et de pouvo
 <br><br><br>
 
 ## Les éléments de configuration relatifs à la sécurité se trouvent sur la page dédiée du Wiki → [Sécurisation du service Web](https://github.com/CarlierLouis/AdminII-Projet-2022/wiki/S%C3%A9curisation-du-service-Web)
+
+<br>
+
+# → [Sources](https://github.com/CarlierLouis/AdminII-Projet-2022/wiki/Sources-li%C3%A9es-au-Web)
