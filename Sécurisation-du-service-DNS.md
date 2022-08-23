@@ -33,9 +33,15 @@ Cela permettra l'activation du service.
 Ensuite nous générons des clés KSK (Key Signing Key) et ZSK (Zone Signing Key) dans le répertoire de bind:
 
 ```bash
-dnssec-keygen
-dnssec-keygen  
+dnssec-keygen -a 
+dnssec-keygen -a 
 ```
+
+Il y a donc 2 clés publiques et 2 clés privés. Pour plus de facilité, nous pouvons renommer les clés afin de les retrouver plus facilement dans la suite des configuration.
+
+```bash
+````
+ Ces lignes son à ajouter à la suite de la configuration.
 
 
 <br>
