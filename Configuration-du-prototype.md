@@ -97,7 +97,7 @@ sudo docker build -t webimg -f Dockerfile .
 ### Lancement du conteneur "web":
 
 ```bash
-docker run -d --name web -p 80:80 -p 443:443 -h mes-b3.ephec-ti.be webimg:latest
+sudo docker run -d --name web -p 80:80 -p 443:443 -h mes-b3.ephec-ti.be webimg:latest
 ```
 
 
@@ -125,11 +125,13 @@ COPY db.sql /etc/db/db.sql
 ### Construction de l'image "dbimg":
 
 ```bash
+sudo docker build -t dbimg -f Dockerfile .
 ```
 
 ### Lancement du conteneur "db":
 
 ```bash
+sudo docker run -it --rm -d -p 3306:3306 --name db -e MYSQL_ROOT_PASSWORD=<MOT DE PASSE> dbimg
 ```
 
 
