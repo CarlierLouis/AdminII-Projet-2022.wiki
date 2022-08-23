@@ -1,5 +1,7 @@
 > ### _Carlier Louis_
 
+# Check List de l'état d'avancement des différentes étapes du projet
+
 # Organisation du Wiki 
 
 # Organisation du repository GitHub
@@ -10,7 +12,6 @@
 
 # Organisation générale dans la réalisation des différentes étapes du projet
 
-# Check List de l'état d'avancement des différentes étapes du projet
 
 # Lancement des différents services
 Les différentes étapes qui suivent sont réalisées à l'aide de l'outil de conteneurisation Docker.
