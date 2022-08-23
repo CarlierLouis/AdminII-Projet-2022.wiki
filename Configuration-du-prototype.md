@@ -1,8 +1,11 @@
 > ### _Carlier Louis_
 
 # Check-list de l'état d'avancement des étapes du projet
+### DNS
 - [x] Le DNS externe est mis en place afin de rendre disponible les autres services s'y rapportant
+### Base de données
 - [x] La base de données mysql est mise en place et les tables nécessaires sont créés afin de permettre la connexion future au site web de b2b
+### Web
 - [x] Mise en place du service web
 - [x] Disponibilité du site statique www
 - [x] Disponibilité du site dynamique b2b
