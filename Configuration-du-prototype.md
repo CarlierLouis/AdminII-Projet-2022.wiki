@@ -51,9 +51,17 @@ Exemple:
 
 # Workflow utilisé dans la création et la mise en place des configurations
 
-Les différentes étapes liées à la mise en place des configurations sont semblables pour tous les services sur lesquels j'ai travaillé.
+Les étapes liées à la mise en place des configurations sont semblables pour tous les services sur lesquels j'ai travaillé.
 
-Premièrement, 
+* Premièrement, après m'être documenté afin d'avoir bien en tête tous les éléments et étapes à implémenter, je crée les fichiers concernés dans la partie dédiée au service sur le VPS.
+
+* Je complète une première fois les fichiers configurations.
+
+* Après cela, je complète mon Dockerfile en l'appliquant aux fichiers précédemment crées.
+
+* Je tente ensuite de lancer le build de mon image, là deux cas de figure peuvent survenir, soit il n'y a aucun soucis précis et l'image se génére correctement, soit une erreur empêchant  la création de celle-ci survient et je dois veillez à la corriger pour que l'image puisse se créer.
+
+* Après avoir 
 
 
 # Organisation du travail 
