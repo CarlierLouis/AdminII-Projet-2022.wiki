@@ -6,9 +6,8 @@
 
 Notre site fonctionnant de base en HTTP, la création et la mise en place d'un certificat SSL permet d'appliquer une couche de chiffrement et de passer le site en HTTPS.
 
-## Certificats auto-signés
 
-Premièrement, il faut installer OpenSSL sur ma machine en local avant de pouvoir effectuer toutes les commandes qui y sont liées.
+Avant toute chose, il faut installer OpenSSL sur ma machine en local avant de pouvoir effectuer toutes les commandes qui y sont liées.
 
 ### La première étape pour cette partie est de générer le certificat d'autorité
 
@@ -28,7 +27,7 @@ Premièrement, il faut installer OpenSSL sur ma machine en local avant de pouvoi
 
 * Après cela, nous allons créer un fichier "extfile" qui contiendra notre nom de domaine et l'adresse IP de notre VPS sur lequel tourne le service web. Il faut pour cela utiliser la commande ```echo "subjectAltName=DNS:mes-b3.ephec-ti.be,IP:37.187.225.241" >> extfile.cnf```.
 
-* Enfin, la dernière étape est de créer notre certificat. Attention pour cette étape, il faut bien s'assurer que notre fichier "extfile.conf" soit au format UTF-8. La commande est ```openssl x509 -req -sha256 -days 3650 -in cert.csr -CA ca.pem -CAkey ca-key.pem -out cert.pem -extfile extfile.cnf -CAcreateserial```
+* Enfin, il faut créer notre certificat. Attention pour cette étape, il faut bien s'assurer que notre fichier "extfile.conf" soit au format UTF-8. La commande est ```openssl x509 -req -sha256 -days 3650 -in cert.csr -CA ca.pem -CAkey ca-key.pem -out cert.pem -extfile extfile.cnf -CAcreateserial```
 
 <br>
 
@@ -37,6 +36,12 @@ Nous pouvons vérifier si le certificat que nous venons de créer est bien valid
 Si tout c'est passé comme prévu la commande reverra:
 
 ![verif-certificat-ssl](https://user-images.githubusercontent.com/63374771/186259297-dfee5849-7de6-4b54-9820-2e3115fbd48b.jpg)
+
+### Installation de la certification du certificat d'autorité en tant que certificat d'autorité racine de confiance
+
+Il faut utiliser pour cette dernière étape: ```Import-Certificate -FilePath "ca.pem" -CertStoreLocation Cert:\LocalMachine\Root```.
+
+
 
 
 
