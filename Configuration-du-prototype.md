@@ -31,6 +31,8 @@ L'organisation sur le VPS n'est pas plus complexe. En effet, dans le répertoire
 
 # Bonnes pratiques liées à la gestion des configurations
 
+Afin d'assurer un suivi clair des configurations en cours de création et de l'historique de celles-ci, de fréquents commits ont été effectués sur le dépôt GitHub. Ces commits sont généralement accompagnés d'un message indiquant les modifications effectué sur les fichiers de configurations.
+
 # Workflow utilisé dans la création et la mise en place des configurations
 
 # Organisation du travail 
