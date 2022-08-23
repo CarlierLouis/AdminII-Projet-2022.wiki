@@ -23,6 +23,9 @@ La démarche à suivre reste semblable peu importe le service:
 2. La construction de cette image (build).
 3. La création et le lancement du conteneur (run).
 
+
+
+
 * ## DNS
 
 ### Dockerfile du DNS:
@@ -46,6 +49,18 @@ EXPOSE 53/tcp
 #Commande réalisé au démarrage du conteneur
 CMD ["named","-g"]
 ```
+
+### Construction de l'image "soaimg":
+
+```bash
+```
+
+### Lancement du conteneur "soa":
+
+```bash
+```
+
+
 
 * ## Web
 
@@ -71,6 +86,19 @@ EXPOSE 53/tcp
 CMD ["named","-g"]
 ```
 
+### Construction de l'image "webimg":
+
+```bash
+```
+
+### Lancement du conteneur "web":
+
+```bash
+```
+
+
+
+
 * ## Base de données
 
 ### Dockerfile de la base de données mysql:
@@ -88,6 +116,16 @@ WORKDIR /etc/
 
 # Copie du fichier sql de création de la db et des tables nécessaires
 COPY db.sql /etc/db/db.sql
+```
+
+### Construction de l'image "dbimg":
+
+```bash
+```
+
+### Lancement du conteneur "db":
+
+```bash
 ```
 
 
