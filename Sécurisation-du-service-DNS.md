@@ -16,3 +16,8 @@ Le premier consiste à se faire passer pour quelqu'un d'autre afin de récupére
 Ici, nous allons utiliser le DNSSEC qui est une sécurisation de l'authentification du DNS en créant des clés publiques et des clés privés. Sans les clés privés, les pirates auront plus de difficultés à détourner le DNS.
 
 # Configuration de la sécurisation du DNSSEC
+
+
+<br>
+
+# → [Sources](https://github.com/CarlierLouis/AdminII-Projet-2022/wiki/Sources-li%C3%A9es-au--DNS)
