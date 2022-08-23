@@ -18,6 +18,9 @@ Voici d'ailleurs le lien vers le schéma complet du réseau WoodyToys si tous le
 - [x] Création du certificat SSL pour le service web
 - [x] Les 2 sites sont accessibles en https
 
+
+
+
 # Organisation du Wiki 
 
 L'organisation du wiki est très intuitive:
@@ -175,6 +178,13 @@ sudo docker build -t dbimg -f Dockerfile .
 sudo docker run -it --rm -d -p 3306:3306 --name db -e MYSQL_ROOT_PASSWORD=<MOT DE PASSE> dbimg
 ```
 
+# Schéma des services implémentés
+
+![Schémas-Page-2 drawio](https://user-images.githubusercontent.com/63374771/186174254-c41df997-406c-435d-860a-4c65dfa43b98.png)
+
+La structure est ici un peu particulière car travaillant seul, les services qu'ils fassent partie de la DMZ ou de l'intranet se trouvent sur le même VPS.
+
+Ainsi la db (présente dans l'intranet au niveau du schéma WoddyToys) et les services web et DNS (présent dans la zone DMS sur le schéma WoodyToys) se trouvent sur le même vps, chose qui n'aurait naturellement pas été pensée de la même manière si plusieurs VPS avaient été à disposition.
 
 
 
