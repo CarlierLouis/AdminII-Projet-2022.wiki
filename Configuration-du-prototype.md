@@ -53,11 +53,13 @@ CMD ["named","-g"]
 ### Construction de l'image "soaimg":
 
 ```bash
+sudo docker build -t soaimg -f Dockerfile .
 ```
 
 ### Lancement du conteneur "soa":
 
 ```bash
+sudo docker run -d --name soa -p 53:53/udp soaimg:latest
 ```
 
 
@@ -89,11 +91,13 @@ CMD ["named","-g"]
 ### Construction de l'image "webimg":
 
 ```bash
+sudo docker build -t webimg -f Dockerfile .
 ```
 
 ### Lancement du conteneur "web":
 
 ```bash
+docker run -d --name web -p 80:80 -p 443:443 -h mes-b3.ephec-ti.be webimg:latest
 ```
 
 
