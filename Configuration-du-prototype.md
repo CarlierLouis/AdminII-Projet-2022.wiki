@@ -25,6 +25,8 @@ Le repository est organisé de manière très simple. Pour chaque service un dos
 
 # Organisation du VPS
 
+L'organisation sur le VPS n'est pas plus complexe. En effet, dans le répertoire ``` /home ``` se trouve des dossiers ``` web ```, ``` db``` et ``` dnsext ``` et tous les fichiers de configurations y sont placés afin de facilité l'organisation lors du lancement ou de la modification des fichiers d'un service. 
+
 # Bonnes pratiques liées à la gestion des configurations
 
 # Workflow utilisé dans la création et la mise en place des configurations
@@ -40,7 +42,7 @@ La démarche à suivre reste semblable peu importe le service:
 2. La construction de cette image (build).
 3. La création et le lancement du conteneur (run).
 
-
+Attention à bien se placer dans le dossier relatif aux services avant de commencer les différentes démarches.
 
 
 * ## DNS
