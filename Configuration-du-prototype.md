@@ -35,7 +35,17 @@ Afin d'assurer un suivi clair des configurations en cours de création et de l'h
 
 Au niveau du wiki, même si cela est moins important car je suis seul dans ce groupe, l'état d'avancement a également été mis à jour régulièrement en validant au fur et à mesures les différents points des check lists au niveau des configurations.
 
+De plus, tous les fichiers de configuration sont accompagnés de commentaires à même le fichier afin d'expliquer en un coup d'œil l'utilité de tel ou tel ligne ou commande.
+
+Exemple:
+
+![image](https://user-images.githubusercontent.com/63374771/186162562-4db3ad59-31cf-4052-9151-6d22e933fb11.png)
+
+
 # Workflow utilisé dans la création et la mise en place des configurations
+
+Toutes les configurations 
+
 
 # Organisation du travail 
 
