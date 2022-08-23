@@ -7,6 +7,6 @@ Tout service informatique peut se faire attaquer de différentes manières afin 
 Ici le DNS connait deux grandes familles d'attaques:
 
 * Le DNS spoofing
-* Le DNS cache poisoning
+* Le DNS cache poisonning
 
 # Configuration de la sécurisation du DNSSEC
