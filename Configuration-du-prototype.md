@@ -1,5 +1,7 @@
 > ### _Carlier Louis_
 
+<br>
+
 Étant seul dans ce groupe, les configurations demandées ne sont réalisées que pour certains services ( à savoir le DNS externe et le web + base de données). Cependant, les autres services sont mentionnées à divers endroits comme dans les schémas, analyses ou dans la mise en place du fichier de zone du DNS. Cela afin de tout de même avoir une analyse globale du cahier des charges et de la demande même si certains services ne sont pas implémentés.
 
 # Check-list de l'état d'avancement des étapes du projet
