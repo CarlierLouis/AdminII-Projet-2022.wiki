@@ -5,7 +5,6 @@
 Les vulnérabilités liées à un site et à un service web sont nombreuses et il est important d'établir certaines protections et sécurisations liées à ceux-ci. 
 
 
-
 # Mise en place de la certification SSL
 
 Notre site fonctionnant de base en HTTP, la création et la mise en place d'un certificat SSL permet d'appliquer une couche de chiffrement et de passer le site en HTTPS.
