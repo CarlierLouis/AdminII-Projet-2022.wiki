@@ -71,13 +71,13 @@ EXPOSE 53/tcp
 CMD ["named","-g"]
 ```
 
-### Construction de l'image "soaimg":
+### Construction de l'image _soaimg_:
 
 ```bash
 sudo docker build -t soaimg -f Dockerfile .
 ```
 
-### Lancement du conteneur "soa":
+### Lancement du conteneur _soa_:
 
 ```bash
 sudo docker run -d --name soa -p 53:53/udp soaimg:latest
@@ -109,13 +109,13 @@ EXPOSE 53/tcp
 CMD ["named","-g"]
 ```
 
-### Construction de l'image "webimg":
+### Construction de l'image _webimg_:
 
 ```bash
 sudo docker build -t webimg -f Dockerfile .
 ```
 
-### Lancement du conteneur "web":
+### Lancement du conteneur _web_:
 
 ```bash
 sudo docker run -d --name web -p 80:80 -p 443:443 -h mes-b3.ephec-ti.be webimg:latest
@@ -143,13 +143,13 @@ WORKDIR /etc/
 COPY db.sql /etc/db/db.sql
 ```
 
-### Construction de l'image "dbimg":
+### Construction de l'image _dbimg_:
 
 ```bash
 sudo docker build -t dbimg -f Dockerfile .
 ```
 
-### Lancement du conteneur "db":
+### Lancement du conteneur _db_:
 
 ```bash
 sudo docker run -it --rm -d -p 3306:3306 --name db -e MYSQL_ROOT_PASSWORD=<MOT DE PASSE> dbimg
