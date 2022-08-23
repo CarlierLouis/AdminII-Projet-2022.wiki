@@ -1,6 +1,6 @@
 > ### _Carlier Louis_
 
-# Check-list de l'état d'avancement des différentes étapes du projet
+# Check-list de l'état d'avancement des étapes du projet
 
 # Organisation du Wiki 
 
