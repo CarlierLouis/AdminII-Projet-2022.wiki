@@ -40,6 +40,8 @@ dnssec-keygen -a
 Il y a donc 2 clés publiques et 2 clés privés. Pour plus de facilité, nous pouvons renommer les clés afin de les retrouver plus facilement dans la suite des configuration.
 
 ```bash
+$ INCLUDE "mes-b3.ephec-ti.be.ksk.key"
+$ INCLUDE "mes-b3.ephec-ti.be.zsk.key"
 ````
  Ces lignes son à ajouter à la suite de la configuration.
 
