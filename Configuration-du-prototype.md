@@ -6,11 +6,14 @@
 
 # Organisation du repository GitHub
 
+# Organisation du VPS
+
 # Bonnes pratiques liées à la gestion des configurations
 
 # Workflow utilisé dans la création et la mise en place des configurations
 
-# Organisation générale dans la réalisation des différentes étapes du projet
+# Organisation du travail 
+
 
 
 # Lancement des différents services
@@ -18,7 +21,66 @@ Les différentes étapes qui suivent sont réalisées à l'aide de l'outil de co
 La démarche à suivre reste semblable peu importe le service:
 1. Création du fichier _Dockerfile_ permettant d'initialiser l'image selon laquelle le conteneur va être créé.
 2. La construction de cette image (build).
-3. La création et le lancement du conteneur.
+3. La création et le lancement du conteneur (run).
+
+* ## DNS
+Dockerfile du DNS:
+```bash
+#Image ubuntu officielle
+FROM ubuntu:latest
+
+#Installation de bind9 et d'outils nécessaires pour le débugging
+RUN apt update && apt upgrade -y && apt install bind9 bind9utils dnsutils net-tools -y
+
+#Copie des fichiers à implémenter dans le container docker "dnsext".
+COPY named.conf /etc/bind
+
+COPY mes-b3.ephec-ti.be /etc/bind
+
+#Exposition des ports 53 tcp et udp de l'image
+EXPOSE 53/udp
+EXPOSE 53/tcp
+
+#Commande réalisé au démarrage du conteneur
+CMD ["named","-g"]
+```
+
+* ## Web
+```bash
+#Image ubuntu officielle
+FROM ubuntu:latest
+
+#Installation de bind9 et d'outils nécessaires pour le débugging
+RUN apt update && apt upgrade -y && apt install bind9 bind9utils dnsutils net-tools -y
+
+#Copie des fichiers à implémenter
+COPY named.conf /etc/bind
+
+COPY mes-b3.ephec-ti.be /etc/bind
+
+#Exposition des ports 53 tcp et udp de l'image
+EXPOSE 53/udp
+EXPOSE 53/tcp
+
+#Commande réalisé au démarage du conteneur
+CMD ["named","-g"]
+```
+
+* ## Base de données
+```bash
+# Image mysql offcielle
+FROM mysql:8.0.30-debian
+
+# Installation des outils
+RUN apt update && apt-get upgrade -y
+RUN apt-get install vim -y
+
+# Définition du working directory
+WORKDIR /etc/
+
+# Copie du fichier sql de création de la db et des tables nécessaires
+COPY db.sql /etc/db/db.sql
+```
 
 
 
