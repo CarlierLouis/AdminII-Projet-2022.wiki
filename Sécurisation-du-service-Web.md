@@ -37,9 +37,9 @@ Si tout c'est passé comme prévu la commande reverra:
 
 ![verif-certificat-ssl](https://user-images.githubusercontent.com/63374771/186259297-dfee5849-7de6-4b54-9820-2e3115fbd48b.jpg)
 
-### Installation de la certification du certificat d'autorité en tant que certificat d'autorité racine de confiance
+### Pour finir, il faut installer la certification du certificat d'autorité en tant que certificat d'autorité racine de confiance
 
-Il faut utiliser pour cette dernière étape: ```Import-Certificate -FilePath "ca.pem" -CertStoreLocation Cert:\LocalMachine\Root```.
+* Il faut utiliser pour cette dernière étape: ```Import-Certificate -FilePath "ca.pem" -CertStoreLocation Cert:\LocalMachine\Root```.
 
 
 
