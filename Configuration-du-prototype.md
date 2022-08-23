@@ -59,13 +59,23 @@ Les étapes liées à la mise en place des configurations sont semblables pour t
 
 * Après cela, je complète mon Dockerfile en l'appliquant aux fichiers précédemment crées.
 
-* Je tente ensuite de lancer la construction de mon image Docker (commande ```build```), là deux cas de figure peuvent survenir, soit il n'y a aucun soucis précis et l'image se génère correctement, soit une erreur empêchant  la création de celle-ci survient et je dois veiller à la corriger pour que l'image puisse se créer.
+* Je tente ensuite de lancer la construction de mon image Docker (commande ```docker build```), là deux cas de figure peuvent survenir, soit il n'y a aucun soucis précis et l'image se génère correctement, soit une erreur empêchant  la création de celle-ci survient et je dois veiller à la corriger pour que l'image puisse se créer.
 
-* Mon image créée, je tente de lancer mon conteneur (commande ```run```) et même déroulé que pour le build de l'image.
+* Mon image créée, je tente de lancer mon conteneur (commande ```docker run```) et même déroulé que pour le build de l'image.
 
 * Une fois le conteneur lancé, j'accède à celui-ci grâce à la commande ```docker exec -ti <Nom donné au conteneur> bash```, cela me permet de rentrer directement dans les configurations copiées sur le conteneur et de vérifier si tout c'est bien appliqué comme précisé dans le Dockerfile.
 
 * Pour terminer, je vérifie que mon service marche fonctionnellement parlant et je teste son accessibilité pour les cibles spécifiées dans le cahier des charges. 
+
+<br>
+
+Si je souhaite arrêter mon service, je peux arrêter le conteneur à l'aide de la commande ```docker stop```.
+
+Dans le cas de figure où je souhaiterais créer un nouveau conteneur pour un service mais que le précédent est toujours présent, je peux utiliser la commande ```docker rm <Nom donné au conteneur>```.
+
+On peut faire de même pour les images, grâce à la commande ```docker rmi <Nom donné à l'image>```, cependant cela n'est pas nécessaire car si on "rebuild" une image avec le nom d'une déjà existante, cela remplace l'ancienne par la nouvelle.
+
+Les commandes ```docker ps``` et ```docker images``` sont souvent utilisées car elles permettent de retourner une liste de tous les conteneurs et images créés.
 
 
 # Organisation du travail 
