@@ -21,6 +21,7 @@ L'organisation du wiki est très intuitive:
 * Un schéma global du réseau est également présent dans la section "Schémas", celui comprend tous les services présents dans le cahier des charges, même ceux n'ayant pas été réaliser pour ce groupe.
 
 # Organisation du repository GitHub
+Le repository est organiser de manière très simple, pour chaque service un dossier est présent portant le nom de celui-ci. Ensuite, dans chaque dossier se trouve le Dockerfile du service ainsi que les différents fichiers de configuration. Si ces derniers sont plus nombreux, des sous-dossiers sont présents afin de les structurer davantage.
 
 # Organisation du VPS
 
