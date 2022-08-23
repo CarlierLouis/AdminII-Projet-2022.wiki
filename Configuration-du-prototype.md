@@ -24,7 +24,9 @@ La démarche à suivre reste semblable peu importe le service:
 3. La création et le lancement du conteneur (run).
 
 * ## DNS
-Dockerfile du DNS:
+
+### Dockerfile du DNS:
+
 ```bash
 #Image ubuntu officielle
 FROM ubuntu:latest
@@ -46,6 +48,9 @@ CMD ["named","-g"]
 ```
 
 * ## Web
+
+### Dockerfile du Web:
+
 ```bash
 #Image ubuntu officielle
 FROM ubuntu:latest
@@ -67,6 +72,9 @@ CMD ["named","-g"]
 ```
 
 * ## Base de données
+
+### Dockerfile de la base de données mysql:
+
 ```bash
 # Image mysql offcielle
 FROM mysql:8.0.30-debian
