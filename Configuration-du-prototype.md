@@ -46,7 +46,9 @@ Exemple:
 
 # Workflow utilisé dans la création et la mise en place des configurations
 
+Les différentes étapes liées à la mise en place des configurations sont semblables pour tous les services sur lesquels j'ai travaillé.
 
+Premièrement, 
 
 
 # Organisation du travail 
