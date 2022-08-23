@@ -33,18 +33,31 @@ Cela permettra l'activation du service.
 Ensuite nous générons des clés KSK (Key Signing Key) et ZSK (Zone Signing Key) dans le répertoire de bind:
 
 ```bash
-dnssec-keygen -a 
-dnssec-keygen -a 
+dnssec-keygen -a RSASHA256 -b 2048 -f KSK mes-b3.ephec-ti.be
+dnssec-keygen -a RSASHA256 -b 1024 mes-b3.ephec-ti.be
 ```
 
 Il y a donc 2 clés publiques et 2 clés privés. Pour plus de facilité, nous pouvons renommer les clés afin de les retrouver plus facilement dans la suite des configuration.
 
-```bash
-$ INCLUDE "mes-b3.ephec-ti.be.ksk.key"
-$ INCLUDE "mes-b3.ephec-ti.be.zsk.key"
-````
- Ces lignes son à ajouter à la suite de la configuration.
+<br>
 
+Après cette étape, nous pouvons indiquer au fichier de zone quelles sont les clés publics:
+
+```bash
+$INCLUDE "mes-b3.ephec-ti.be.ksk.key"
+$INCLUDE "mes-b3.ephec-ti.be.zsk.key"
+````
+Ces lignes sont à ajouter à la suite de la configuration.
+
+<br>
+
+Avant de finir, nous devons signer la zone afin de crypter celle-ci et la rendre sécurisé:
+
+```bash
+dnssec-signzone -o mes-b3.ephec-ti.be -N INCREMENT -t -k mes-b3.ephec-ti.be.ksk.key mes-b3.ephec-ti.be mes-b3.ephec-ti.be.zsk.key
+```
+
+# Vérification du fonctionnement à l'aide MX Toolbox
 
 <br>
 
