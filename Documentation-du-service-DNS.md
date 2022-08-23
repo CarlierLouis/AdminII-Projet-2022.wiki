@@ -152,7 +152,7 @@ named-checkzone mes-b3.ephec-ti.be mes-b3.ephec-ti.be //Vérifie si le fichier d
 
 Deuxièmement, si rien n'a été modifié, on peut vérifier les logs du serveur depuis l'extérieur du conteneur :
 ```bash
-docker log <nom du conteneur>
+docker logs <nom du conteneur>
 ```
 
 Et enfin, on peut regarder dans les fichier de logs du conteneur :
