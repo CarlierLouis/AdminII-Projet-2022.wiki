@@ -17,6 +17,26 @@ Ici, nous allons utiliser le DNSSEC qui est une sécurisation de l'authentificat
 
 # Configuration de la sécurisation du DNSSEC
 
+Dans le fichier de configuration de bind "named.conf", il faut ajouter les lignes d'options suivantes: 
+
+```bash
+allow-transfert {
+        none;    // Refus du transfert de zone
+};
+
+dnssec-enable yes;
+dnssec-validation auto;
+```
+ 
+Cela permettra l'activation du service.
+
+Ensuite nous générons des clés KSK (Key Signing Key) et ZSK (Zone Signing Key) dans le répertoire de bind:
+
+```bash
+dnssec-keygen
+dnssec-keygen  
+```
+
 
 <br>
 
