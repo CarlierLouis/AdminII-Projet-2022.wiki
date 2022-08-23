@@ -24,3 +24,6 @@
 * [Maîtriser MySQL en CLI](https://buzut.net/maitrisez-mysql-en-cli/)
 
 * [Fix – MySQL ERROR 1819 (HY000): Your password does not satisfy the current policy requirements](https://ostechnix.com/fix-mysql-error-1819-hy000-your-password-does-not-satisfy-the-current-policy-requirements/)
+
+* [How to create a valid self signed SSL Certificate?](https://www.youtube.com/watch?v=VH4gXcvkmOY)
+
