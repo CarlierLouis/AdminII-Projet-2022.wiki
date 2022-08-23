@@ -184,7 +184,7 @@ sudo docker run -it --rm -d -p 3306:3306 --name db -e MYSQL_ROOT_PASSWORD=<MOT D
 
 La structure est ici un peu particulière car travaillant seul, les services qu'ils fassent partie de la DMZ ou de l'intranet se trouvent sur le même VPS.
 
-Ainsi la db (présente dans l'intranet au niveau du schéma WoddyToys) et les services web et DNS (présent dans la zone DMS sur le schéma WoodyToys) se trouvent dans leurs propres conteneurs Docker mais sur le même vps, chose qui n'aurait naturellement pas été pensée de la même manière si plusieurs VPS avaient été à disposition.
+Ainsi la db (présente dans l'intranet au niveau du schéma WoddyToys) et les services web et DNS (présent dans la zone DMZ sur le schéma WoodyToys) se trouvent dans leurs propres conteneurs Docker mais sur le même vps, chose qui n'aurait naturellement pas été pensée de la même manière si plusieurs VPS avaient été à disposition.
 
 
 
