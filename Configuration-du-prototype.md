@@ -78,7 +78,6 @@ On peut faire de même pour les images, grâce à la commande ```docker rmi <Nom
 Les commandes ```docker ps``` et ```docker images``` sont souvent utilisées car elles permettent de retourner une liste de tous les conteneurs et images créés.
 
 
-# Organisation du travail 
 
 
 
