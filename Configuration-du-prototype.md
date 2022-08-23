@@ -1,6 +1,13 @@
 > ### _Carlier Louis_
 
 # Check-list de l'état d'avancement des étapes du projet
+- [x] Le DNS externe est mis en place afin de rendre disponible les autres services s'y rapportant
+- [x] La base de données mysql est mise en place et les tables nécessaires sont créés afin de permettre la connexion future au site web de b2b
+- [x] Mise en place du service web
+- [x] Disponibilité du site statique www
+- [x] Disponibilité du site dynamique b2b
+- [x] Création du certificat SSL pour le service web
+- [x] Les 2 sites sont accessibles en https
 
 # Organisation du Wiki 
 
