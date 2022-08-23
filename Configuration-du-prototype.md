@@ -1,5 +1,7 @@
 > ### _Carlier Louis_
 
+Étant seul dans ce groupe, les configurations demandées ne sont réalisées que pour certains services ( à savoir le DNS externe et le web + base de données). Cependant, les autres services sont mentionnées à divers endroits comme dans les schémas, analyses ou dans la mise en place du fichier de zone du DNS. Cela afin de tout de même avoir une analyse globale du cahier des charges et de la demande même si certains services ne sont pas implémentés.
+
 # Check-list de l'état d'avancement des étapes du projet
 ### DNS
 - [x] Le DNS externe est mis en place afin de rendre disponible les autres services s'y rapportant
@@ -25,7 +27,7 @@ Le repository est organisé de manière très simple. Pour chaque service un dos
 
 # Organisation du VPS
 
-L'organisation sur le VPS n'est pas plus complexe. En effet, dans le répertoire ``` /home ``` se trouve des dossiers ``` web ```, ``` db``` et ``` dnsext ``` et tous les fichiers de configurations y sont placés afin de facilité l'organisation lors du lancement ou de la modification des fichiers d'un service. 
+L'organisation sur le VPS n'est pas plus complexe. En effet, dans le répertoire ``` /home ``` se trouve des dossiers ``` web ```, ``` db``` et ``` dnsext ``` et tous les fichiers de configurations y sont placés afin de faciliter l'organisation lors du lancement ou de la modification des fichiers d'un service. 
 
 # Bonnes pratiques liées à la gestion des configurations
 
