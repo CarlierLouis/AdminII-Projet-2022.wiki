@@ -171,6 +171,6 @@ $ $TTL 604800
 
 Le "." est manquant et lors du lancement du service, il pense que le nom de domaine doit être "mes-b3.ephec-ti.be.ns.mes-b3.ephec-ti.be" ce qui est faux.
 
-<br><br>
+<br><br><br>
 
-## Les éléments de configuration relatifs à la sécurité se trouvent sur la page dédiée du Wiki → [Sécurisation du DNS](https://github.com/CarlierLouis/AdminII-Projet-2022/wiki/S%C3%A9curisation-du-service-DNS)
+## Les éléments de configuration relatifs à la sécurité se trouvent sur la page dédiée du Wiki → [Sécurisation du service DNS](https://github.com/CarlierLouis/AdminII-Projet-2022/wiki/S%C3%A9curisation-du-service-DNS)
