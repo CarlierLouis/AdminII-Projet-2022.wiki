@@ -11,6 +11,11 @@
 
 # Organisation du Wiki 
 
+L'organisation du wiki est très intuitive:
+* Une sidebar est présente afin de naviguer rapidement entre les différentes sections.
+* Chaque section est définie par le titre du service concerné.
+* Pour chaque service, différentes pages sont présentes (analyse, configuration, documentation, sécurisation ainsi que les sources consultées) en fonction du plan de répartition prévu dans la page "Home"
+
 # Organisation du repository GitHub
 
 # Organisation du VPS
