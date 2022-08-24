@@ -51,6 +51,8 @@ Le serveur réseau reçoit les données des passerelles et les transferts au ser
 
 Le serveur d'applications permet d'interpréter les données reçues. C'est ce serveur qui est responsable du cryptage, du décryptage et du traitement des payloads de la couche application. De nombreuses application avec différents type de cryptage ou d'encodage peuvent être prise en compte par ce serveur afin d'assurer la sécurité des données et la qualité de la transmission.
 
+# Couverture réseau de LoRaWAN
+
 # Sécurité du réseau LoRaWAN
 
 Une sécurité irréprochable est indispensable pour toute conception LPWAN. LoRaWAN utilise un cryptage AES 128 bits et comprend deux couches de sécurité indépendantes : une clé de session réseau (NwkSKey) et une clé de session d'application (AppSKey).
@@ -121,6 +123,8 @@ Pour un déploiement plus conséquent, il est conseillé d'utiliser la méthode 
 8) [Développez avec LoRa pour les applications IoT bas débit, longue portée](https://www.digikey.be/fr/articles/develop-lora-for-low-rate-long-range-iot-applications) - Nom du site: **Digi-Key** -  Auteur: **/** - Date de visite: **20/08/2022** - Dernière date de modification: **/**
 
 9) [LoRaWAN](https://www.frugalprototype.com/technologie-lora-reseau-lorawan/) - Nom du site: **Frugal Prototype** -  Auteur: **Ali Benfattoum** - Date de visite: **20/08/2022** - Dernière date de modification: **/**
+
+10) [Cours sur le Réseau LoRaWAN](http://cedric.cnam.fr/~bouzefra/cours/cours_Lora.pdf) - Auteur: **Samia Bouzefrane** - Date de visite: **20/08/2022**
  
 
 
