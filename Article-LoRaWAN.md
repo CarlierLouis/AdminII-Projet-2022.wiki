@@ -61,6 +61,10 @@ _Le flux de données d'un dispositif de terminaison LoRa vers l'application incl
 
 La couche de sécurité du réseau permet de garantir l'authenticité du nœud au sein du réseau tandis que au niveau de l'application, elle garantit l'interdiction d'accès aux données d'application de l'utilisateur final par l'opérateur réseau.
 
+Logiquement, la clé applicative n’est connue que du fournisseur de l’application en question,  évitant ainsi qu’un tiers ne puisse consulter les données. Pour sa part, la clé réseau, est communiquée par l’opérateur du réseau aux fournisseurs d’applications autorisés.
+
+Ces clés servent à sécuriser les données transmises par les équipements au travers du réseau mais elles sont également indispensables pour leur activation sur le réseau.
+
 
 # Bibliographie
 
@@ -79,6 +83,8 @@ La couche de sécurité du réseau permet de garantir l'authenticité du nœud a
 7) [LoRaWAN](https://iotindustriel.com/technologies-solutions-iiot/sans-fil/lorawan-conception-et-mise-en-oeuvre-pour-liot/) - Nom du site: **IoT Industriel** -  Auteur: **Yasmine Aloui** - Date de visite: **20/08/2022** - Dernière date de modification: **/**
 
 8) [Développez avec LoRa pour les applications IoT bas débit, longue portée](https://www.digikey.be/fr/articles/develop-lora-for-low-rate-long-range-iot-applications) - Nom du site: **Digi-Key** -  Auteur: **/** - Date de visite: **20/08/2022** - Dernière date de modification: **/**
+
+9) [LoRaWAN](https://www.frugalprototype.com/technologie-lora-reseau-lorawan/) - Nom du site: **Frugal Prototype** -  Auteur: **Ali Benfattoum** - Date de visite: **20/08/2022** - Dernière date de modification: **/**
  
 
 
