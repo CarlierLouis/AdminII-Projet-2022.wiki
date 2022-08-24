@@ -100,7 +100,7 @@ Partie du code du fichier _index.php_ concernée:
 
 # Protection contre le Cross-Site Scripting
 
-
+J'ai dans un premier temps ajouté l'en-tête de réponse HTTP "X-XSS-Protection" dans mon fichier de configuration ```/etc/apache2/conf-enabled/security.conf```. C'est une fonctionnalité qui empêche le chargement des pages lorsqu'elles détectent des attaques de type Cross-Site Scripting (XSS). Cependant ces protections sont en grande partie inutiles dans les navigateurs moderne et même si cette fonctionnalité peut protéger les utilisateurs d'anciens navigateurs Web qui ne prennent pas encore en charge CSP (Content Security Policy) , dans certains cas, la protection XSS peut créer des vulnérabilités XSS dans des sites Web autrement sûrs.
 
 
 <br>
