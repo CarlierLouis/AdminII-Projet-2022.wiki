@@ -37,7 +37,16 @@ dnssec-keygen -a RSASHA256 -b 2048 -f KSK mes-b3.ephec-ti.be
 dnssec-keygen -a RSASHA256 -b 1024 mes-b3.ephec-ti.be
 ```
 
+<br>
+
 Il y a donc 2 clés publiques et 2 clés privés. Pour plus de facilité, nous pouvons renommer les clés afin de les retrouver plus facilement dans la suite des configuration.
+
+```bash
+mv <clé ksk publique> mes-b3.ephec-ti.be.ksk.key
+mv <clé ksk privée> mes-b3.ephec-ti.be.ksk.private
+mv <clé zsk publique> mes-b3.ephec-ti.be.zsk.key
+mv <clé zsk privée> mes-b3.ephec-ti.be.zsk.private
+```
 
 <br>
 
