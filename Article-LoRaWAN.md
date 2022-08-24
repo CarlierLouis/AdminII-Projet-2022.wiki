@@ -32,7 +32,7 @@ Contrairement aux réseaux mobiles "classique" (4G, 5G), LoraWAN n'est pas taill
 
 De plus, la spécification LoRaWAN est une norme qui permet une bonne intégration entre les dispositifs d’autres fabricants. Ce simple facteur est l’une des raisons pour lesquelles la technologie LoRa s’est vite accélérée dans le secteur de l’IoT.
 
-# Fonctionnement de LoRaWAN 
+# Fonctionnement et architecture de LoRaWAN 
 
 L’architecture de LoRaWAN est divisé en quatre composants:
 * End Nodes
