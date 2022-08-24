@@ -100,7 +100,25 @@ $stmt->execute();					  # Exécution de la dirctive sql.
 
 # Protection contre le Cross-Site Scripting
 
+Afin de prévenir le Cross-Site Scripting, j'ai activé la protection X-XSS dans la configuration de apache.
 
+Le fichier de configuration global de Apache se trouve ici: ```/etc/apache2/apache2.conf```.
+
+Avant de modifier la configuration, il faut s'assurer que le "mod_headers" soit bien activé, pour cela il faut utiliser la commande ```a2enmod headers```. 
+
+Chose faite, on ajoute l'en-tête "X-XSS-Protection" et on met sa valeur à 1 et on met également le "mode" en mode "block":
+
+```bash
+# Ajout du Header de sécurité
+<IfModule mod_headers.c>
+    # Protection contre les attaques XSS 
+    Header set X-XSS-Protection "1; mode=block"
+</IfModule>
+```
+
+Si une attaque de Cross-Site Scripting est détectée, le navigateur nettoiera la page et empêchera également le rendu de la page.
+
+Après cela, on redémarre le service afin d'appliquer les modifications: ```service apache2 reload```.
 
 
 <br>
