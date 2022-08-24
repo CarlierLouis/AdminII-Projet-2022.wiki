@@ -57,6 +57,12 @@ Avant de finir, nous devons signer la zone afin de crypter celle-ci et la rendre
 dnssec-signzone -o mes-b3.ephec-ti.be -N INCREMENT -t -k mes-b3.ephec-ti.be.ksk.key mes-b3.ephec-ti.be mes-b3.ephec-ti.be.zsk.key
 ```
 
+Si tout s'est bien passé, la commande renvoi:
+
+![Capture d’écran 2022-08-24 092609](https://user-images.githubusercontent.com/63374771/186357352-8b37e6be-8549-472c-a62d-cb9312e4cac0.jpg)
+
+
+
 Cette commande génère un fichier signé du fichier de zone. Nous devons donc le référer à la place de l'ancien dans le fichier de configuration de bind.
 
 ```bash
