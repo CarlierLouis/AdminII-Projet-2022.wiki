@@ -44,6 +44,37 @@ Si tout c'est passé comme prévu la commande reverra:
 
 * Il faut utiliser pour cette dernière étape: ```Import-Certificate -FilePath "ca.pem" -CertStoreLocation Cert:\LocalMachine\Root```.
 
+# Protection contre les injections SQL
+
+Le site de b2b établit une connexion avec notre base de données et nous avons depuis celui-ci la possibilité d'ajouter de nouveaux jouets à la db. C'est pourquoi les risques liés à une attaque par injection SQL ne sont pas négliger.
+
+Quelque soit la base de données utilisée, une bonne façon d'éviter les menaces liées aux injections SQL est de séparer les données de SQL. De cette manière, les données restent des données et ne seront jamais interprétées comme des commandes.
+
+Il faut utiliser des instructions préparées et des requêtes paramétrées, il s'agit d'instructions SQL qui sont envoyées et analysées par le serveur de base de données séparément de tous les paramètres. De cette manière, il est impossible pour une personne malveillante d'injecter du code SQL.
+
+Partie du code du fichier _index.php_ concernée:
+
+```bash
+# Boucle permettant l'affichage en "liste" des différents jouets présents dans la base de données.
+        while ($row = mysqli_fetch_array($affichage)) {
+            echo $row['id'] . ': ' . $row['nom'] . ' ' . $row['prix'] . ' <br />';
+        }
+        
+	# Condition permettant lors du "submit" du boutton du formulaire html en dessous, d'envoyer les données rentrées dans ce formulaire dans la base de données.
+        if (isset($_POST['submit'])) {
+     
+        $nom = $_POST["nom"];      # Définit les variables en fonction des valeurs rentrées pour nom et prix dans le formulaire avec la méthode POST.
+	$prix = $_POST["prix"]; 
+      
+        $sql = "INSERT INTO jouets (nom, prix) VALUES (?,?)";     # Directive sql permettant d'insérer un nouvel élément dans la table "jouets" de la base de données.
+        $stmt= $db->prepare($sql);
+        $stmt->bind_param("si", $nom, $prix);                     # Le premier paramètre de "bind_param()" ici "si" permet de spécifier le type de chacune des variables(s = string, i = integer).   
+        $stmt->execute();					  # Exécution de la dirctive sql.
+            
+        } 
+```
+
+
 
 <br>
 
