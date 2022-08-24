@@ -70,7 +70,7 @@ zone "mes-b3.ephec-ti.be" IN {
 La configuration est désormais finie, maintenant nous pouvons redémarrer le conteneur afin de relancer le service DNS:
 
 ```bash
-docker restart dnsext
+docker restart soa
 ```
 
 # Vérification du fonctionnement à l'aide MX Toolbox
