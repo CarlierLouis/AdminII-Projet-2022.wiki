@@ -59,11 +59,39 @@ Une sécurité irréprochable est indispensable pour toute conception LPWAN. LoR
 
 _Le flux de données d'un dispositif de terminaison LoRa vers l'application inclut un processus de cryptage et de décryptage au début et à la fin de la chaîne, pour que seuls le capteur du nœud d'extrémité et l'application aient accès aux données en texte brut._
 
+<br>
+
 La couche de sécurité du réseau permet de garantir l'authenticité du nœud au sein du réseau tandis que au niveau de l'application, elle garantit l'interdiction d'accès aux données d'application de l'utilisateur final par l'opérateur réseau.
 
 Logiquement, la clé applicative n’est connue que du fournisseur de l’application en question,  évitant ainsi qu’un tiers ne puisse consulter les données. Pour sa part, la clé réseau, est communiquée par l’opérateur du réseau aux fournisseurs d’applications autorisés.
 
 Ces clés servent à sécuriser les données transmises par les équipements au travers du réseau mais elles sont également indispensables pour leur activation sur le réseau.
+
+# Activation d’un équipement LoRaWAN
+
+Avant de pouvoir effectuer une quelconque communication à travers un réseau LoRaWAN, les équipements doivent obtenir les clés de session, 2 méthodes d’activation sont possibles: OTAA (Over-The-Air Activation) ou APB (Activation By Personalization).
+
+## Activation avec la méthode OTAA
+
+Pour activer un équipement LoRaWAN avec cette méthode, l’équipement doit transmettre au réseau une demande d’accès ```join request```. Afin de réaliser cela, nous avons besoin de 3 paramètres:
+1. Le DevEUI (id unique de l'équipement)
+2. L'AppEU (id du fournisseur de l’application)
+3. L'AppKey (clé AES 128 déterminée par le fournisseur de l’application)
+
+L'équipement envoie la requête contenant ces 3 paramètres ainsi qu’un MIC calculé avec l'AppKey. Le serveur d'enregistrement va recevoir cette requête et vérifier le MIC grâce à la clé AppKey et si le serveur accepte la requête de l'équipement, la requête ```join accept``` est transmise en réponse à ce dernier.
+
+Ensuite, les clés de session vont pouvoir être calculées à partir des données présentes dans la réponse du serveur.
+
+![image](https://user-images.githubusercontent.com/63374771/186460781-fc8c12ce-b18f-4328-a89b-d8cb49bd9f4e.png)
+
+
+A chaque nouvelle session, ces clés sont renouvelées.
+
+## Activation avec la méthode APB 
+
+Avec cette méthode, les clés de session ainsi que l’adresse de l’équipement sont directement inscrits dans l’équipement LoRaWAN. De cette manière, l'envoi de requête n'est plus nécessaire avant de communiquer sur le réseau. 
+
+Si on suit cette méthode, cela signifie que la communication a lieu sur un réseau spécifique car les clés de session sont connues d'avance. Contrairement à la méthode OTAA, ces clés sont statiques.
 
 
 # Bibliographie
