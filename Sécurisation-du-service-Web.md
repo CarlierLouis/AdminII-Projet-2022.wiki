@@ -100,6 +100,7 @@ Partie du code du fichier _index.php_ concernée:
 
 # Protection contre le Cross-Site Scripting
 
+Afin de définir les paramètres de protection "X-XSS" sur le serveur Apache, il faut la ligne suivante ```Header always set X-XSS-Protection "1;  mode=block"``` dans le fichier de configuration suivant ```/etc/apache2/conf-enabled/security.conf```
 
 <br>
 
