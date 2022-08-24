@@ -51,9 +51,9 @@ Si tout c'est passé comme prévu la commande reverra:
 
 * Il faut utiliser pour cette dernière étape: ```Import-Certificate -FilePath "ca.pem" -CertStoreLocation Cert:\LocalMachine\Root```.
 
-<br><br>
+<br>
 
-Si tout s'est passé comme prévu, le certificat devrait être appliqué et considéré comme valide sur les 2 sites:
+Si tout s'est déroulé correctement, le certificat devrait être appliqué et considéré comme valide sur les 2 sites:
 
 ![image](https://user-images.githubusercontent.com/63374771/186389047-06dff1cf-a521-42b2-ac99-fb8ba99f6968.png)
 
