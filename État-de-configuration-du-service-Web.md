@@ -14,7 +14,7 @@ Site dynamique:
 
 <br>
 
-## [Vidéo de présentation du service fonctionnel](https://ephec-my.sharepoint.com/:v:/g/personal/he201798_students_ephec_be/ETIiwodMiXVKk_7rU4kxeVgBTbA-PpbCGjTKY7UYH70qTw?e=ghWOPk)
+## [Vidéo de présentation du service web fonctionnel](https://ephec-my.sharepoint.com/:v:/g/personal/he201798_students_ephec_be/ETIiwodMiXVKk_7rU4kxeVgBTbA-PpbCGjTKY7UYH70qTw?e=ghWOPk)
 
 
 <br><br>
