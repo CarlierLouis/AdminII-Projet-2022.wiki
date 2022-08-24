@@ -2,9 +2,10 @@
 
 # Article Wiki LoRaWAN - Carlier Louis 
 
+![image](https://user-images.githubusercontent.com/63374771/186425838-bcc3a80a-eccc-464e-b0e1-96ca939edd88.png)
+
 # Introduction
 
-![image](https://user-images.githubusercontent.com/63374771/186425838-bcc3a80a-eccc-464e-b0e1-96ca939edd88.png)
 
 
 LoRaWAN (acronyme de "Long Range Wide-area network") est un protocole de télécommunication radio permettant les communications bas débit et ne nécessitant que très peu de consommation énergétique. 
@@ -33,8 +34,13 @@ De plus, la spécification LoRaWAN est une norme qui permet une bonne intégrati
 
 # Fonctionnement de LoRaWAN 
 
+L’architecture de LoRaWAN est divisé en quatre composants:
+* End Nodes
+* Passerelle
+* Serveur réseau
+* Serveur d’applications
 
-
+Les End Nodes sont situés à l’extrémité du réseau, ce sont des microcontrôleurs base consommation. Ils peuvent être déployé sur le terrain pendant de nombreuses années sans aucune maintenance. Ils sont équipés d’un émetteur LoRa pour pouvoir envoyer des paquets de données à la passerelle.
 
 
 # Bibliographie
