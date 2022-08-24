@@ -81,6 +81,9 @@ docker restart soa
 
 # Vérification du fonctionnement à l'aide MX Toolbox
 
+![119988476-73abc980-bfc6-11eb-99de-589d628d3e5a](https://user-images.githubusercontent.com/63374771/186366204-d2c43e4c-9a15-4234-ac41-47389e35ce24.png)
+
+
 
 <br>
 
