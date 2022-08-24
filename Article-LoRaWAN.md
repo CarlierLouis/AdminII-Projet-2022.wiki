@@ -32,6 +32,13 @@ Contrairement aux réseaux mobiles "classique" (4G, 5G), LoraWAN n'est pas taill
 
 De plus, la spécification LoRaWAN est une norme qui permet une bonne intégration entre les dispositifs d’autres fabricants. Ce simple facteur est l’une des raisons pour lesquelles la technologie LoRa s’est vite accélérée dans le secteur de l’IoT.
 
+<br>
+
+Tableau comparatif des différentes technologies LPWAN: 
+
+![image](https://user-images.githubusercontent.com/63374771/186467492-5856ac47-fdd2-4550-815f-6fa9df5dc959.png)
+
+
 # Fonctionnement et architecture de LoRaWAN 
 
 L’architecture de LoRaWAN est divisé en quatre composants:
@@ -52,6 +59,11 @@ Le serveur réseau reçoit les données des passerelles et les transferts au ser
 Le serveur d'applications permet d'interpréter les données reçues. C'est ce serveur qui est responsable du cryptage, du décryptage et du traitement des payloads de la couche application. De nombreuses application avec différents type de cryptage ou d'encodage peuvent être prise en compte par ce serveur afin d'assurer la sécurité des données et la qualité de la transmission.
 
 # Couverture réseau de LoRaWAN
+
+Chaque opérateur LoRaWAN dispose de son propre réseau et donc de sa propre carte de couverture. Il y a un total de 170 opérateurs dans le monde (chiffre de mai 2022) proposent un réseau LoRaWAN dans plus de 162 pays. En Belgique, le réseau est proposé par Proximus.
+
+![image](https://user-images.githubusercontent.com/63374771/186466575-e27ad0e2-2fdc-4754-ba5c-3300da29cdc2.png)
+
 
 # Sécurité du réseau LoRaWAN
 
