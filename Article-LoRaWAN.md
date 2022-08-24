@@ -93,6 +93,14 @@ Avec cette méthode, les clés de session ainsi que l’adresse de l’équipeme
 
 Si on suit cette méthode, cela signifie que la communication a lieu sur un réseau spécifique car les clés de session sont connues d'avance. Contrairement à la méthode OTAA, ces clés sont statiques.
 
+## Laquelle de ces méthodes utiliser ?
+
+La méthode OTAA est plus sécurisé que la APB, cependant elle est plus complexe à mettre en place. 
+
+Dans le cas d’un prototyoe ou pour une utilisation sur un réseau connu, la méthode APB est largement suffisante.
+
+Pour un déploiement plus conséquent, il est conseillé d'utiliser la méthode OTAA afin d'assurer plus de sécruité. 
+
 
 # Bibliographie
 
