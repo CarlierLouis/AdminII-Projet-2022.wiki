@@ -98,6 +98,7 @@ Partie du code du fichier _index.php_ concernée:
         } 
 ```
 
+# Protection contre le Cross-Site Scripting
 
 
 <br>
