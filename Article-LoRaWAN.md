@@ -4,9 +4,13 @@
 
 # Introduction
 
-LoRaWAN (Long Range Wide-area network) est un protocole permettant les communications bas débit et ne nécessitant que très peu de consommation énergétique. Ce protocole est utilisé dans le cadre de l'internet des objets, c'est à dire l'interconnexion entre internet et des objets, des lieux ou des environnements physiques. Par exemple, il peut être utiliser dans le cadre de monitoring industriel ou encore pour des applications agricoles.
+LoRaWAN (acronyme de "Long Range Wide-area network") est un protocole permettant les communications bas débit et ne nécessitant que très peu de consommation énergétique. Ce protocole est utilisé dans le cadre de l'internet des objets, c'est à dire l'interconnexion entre internet et des objets, des lieux ou des environnements physiques. Par exemple, il peut être utiliser dans le cadre de monitoring industriel ou encore pour des applications agricoles.
 
- 
+Il est est fondé sur la technologie de modulation propriétaire LoRa et est créée en 2009 par la start-up grenobloise Cycléo. L'entreprise a ensuite été rachetée en 2012 pour 21 millions de dollars par le spécialiste américain des semi-conducteurs Semtech. 
+
+LoRa est la couche physique permettant de connecter des capteurs ou objets nécessitant une longue autonomie de batterie à moindre coût. LoRa fait partie des technologies LPWAN (Low Power Wide Area Network) qui assurent une couverture longue portée tout en consommant peu de puissance.
+
+
 
 
 # Bibliographie
