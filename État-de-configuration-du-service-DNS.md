@@ -18,6 +18,10 @@ Si nous testons sur les différentes parties du projet nous avons:
 - [x] Le service mail est accessible
 - [x] Le service VoIP est accessible
 
+<br>
+
+## [Vidéo de présentation du service DNS fonctionnel](https://ephec-my.sharepoint.com/:v:/g/personal/he201798_students_ephec_be/Eb87APygt6dEk-Ci564xeRgBDayAGqkKsyqWJCNkQSs-XA?e=vWfLxe)
+
 
 <br><br>
 _Pour plus de précision concernant le fonctionnement du service mis en place, veuillez vous référer à la [documentation.](https://github.com/CarlierLouis/AdminII-Projet-2022/wiki/Documentation-du-service-DNS)_
