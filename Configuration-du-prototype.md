@@ -9,6 +9,7 @@ Voici d'ailleurs le lien vers le schéma complet du réseau WoodyToys si tous le
 # Check-list de l'état d'avancement des étapes du projet
 ### DNS
 - [x] Le DNS externe est mis en place afin de rendre disponible les autres services s'y rapportant
+- [x] Mise en place du DNSSEC
 ### Base de données
 - [x] La base de données mysql est mise en place et les tables nécessaires sont créés afin de permettre la connexion future au site web de b2b
 ### Web
