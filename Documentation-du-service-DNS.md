@@ -147,7 +147,7 @@ Dans le cas ou un problème survient, il faut vérifier les fichiers de logs ou 
 Premièrement si on change la configuration des fichiers, il faut vérifier la bonne configuration de ceux-ci :
 ```bash
 named-checkconf //Vérifie le fichier de configuration named.conf
-named-checkzone mes-b3.ephec-ti.be mes-b3.ephec-ti.be //Vérifie si le fichier de zone mes-b3.ephec-ti.be donne comme nom de domaine mes-b3.ephec-ti.be
+named-checkzone mes-b3.ephec-ti.be. mes-b3.ephec-ti.be //Vérifie si le fichier de zone mes-b3.ephec-ti.be donne comme nom de domaine mes-b3.ephec-ti.be
 ```
 
 Deuxièmement, si rien n'a été modifié, on peut vérifier les logs du serveur depuis l'extérieur du conteneur :
