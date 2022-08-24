@@ -100,7 +100,16 @@ Partie du code du fichier _index.php_ concernée:
 
 # Protection contre le Cross-Site Scripting
 
-Afin de définir les paramètres de protection "X-XSS" sur le serveur Apache, il faut la ligne suivante ```Header always set X-XSS-Protection "1;  mode=block"``` dans le fichier de configuration suivant ```/etc/apache2/conf-enabled/security.conf```
+Afin de définir les paramètres de protection "X-XSS" sur le serveur Apache, il faut ajouter la ligne suivante ```Header always set X-XSS-Protection "1;  mode=block"``` dans le fichier de configuration suivant ```/etc/apache2/conf-enabled/security.conf```. 
+
+Les paramètres ci-dessus activent le filtre XSS. Si une attaque de type Cross-Site Scripting est détectée, le navigateur nettoiera la page et empêchera également le rendu de la page.
+
+Après cela, nous devons relancer notre service afin d'appliquer les changements: ```service apache2 reload```.
+
+Si on inspecte notre site, dans la partie "network", on peut voir que notre en-tête à bien été appliquée:
+
+![image](https://user-images.githubusercontent.com/63374771/186403171-5a9b0ee2-31ec-406b-972f-96a9b27648ba.png)
+
 
 <br>
 
