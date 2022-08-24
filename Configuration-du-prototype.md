@@ -18,6 +18,7 @@ Voici d'ailleurs le lien vers le schéma complet du réseau WoodyToys si tous le
 - [x] Disponibilité du site dynamique b2b
 - [x] Création du certificat SSL pour le service web
 - [x] Les 2 sites sont accessibles en https
+- [x] Protection du site de b2b contre le injections SQL
 
 
 
