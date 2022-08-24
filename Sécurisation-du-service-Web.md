@@ -120,6 +120,39 @@ Si une attaque de Cross-Site Scripting est détectée, le navigateur nettoiera l
 
 Après cela, on redémarre le service afin d'appliquer les modifications: ```service apache2 reload```.
 
+# Protection du serveur contre les attaques par brute force
+
+Fail2Ban est un petit utilitaire qui permet de configurer le pare-feu iptables à la volée et qui analyse les logs de divers services.
+
+On lui défini une liste de règles qui vont lui permettre de détecter si quelqu’un tente de bruteforcer le SSH.
+
+Premièrement, il faut installer fail2ban sur le VPS, on utilise pour cela la commande ```sudo apt install fail2ban```.
+
+Le fichier de configuration global ```/etc/fail2ban/fail2ban.conf``` ne contient pas grand chose à modifier.
+
+Ici, la configuration est simple et on active seulement les "jails" par default dans le fichier ```/etc/fail2ban/jail.d/defaults-debian.conf```:
+
+```bash
+[sshd]
+enabled = true
+
+[sshd-ddos]
+enabled = true
+
+[recidive]
+enabled = true
+
+[apache]
+enabled = true
+```
+
+Les commandes de base de Fail2Ban sont simples: ```fail2ban2-client``` suivi de ```start, reload, stop, status, ping, help```. 
+
+<br>
+
+Le logging est une partie importante de Fail2Ban, car sans logs, l’outil ne pourrait pas fonctionner.
+
+Fail2Ban génére lui-même ses logs voici quelques commandes intéressantes: ```fail2ban2-client``` suivi de  ```get logtarget``` qui retourne le chemin du fichier de log, ```set loglevel``` qui défini le niveau de logging, ```get loglevel``` qui retourne le niveau de logging et ```set logtarget``` qui définit la cible des logs. 
 
 <br>
 
