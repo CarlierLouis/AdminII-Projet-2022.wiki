@@ -15,7 +15,7 @@ Le premier consiste à se faire passer pour quelqu'un d'autre afin de récupére
 
 Ici, nous allons utiliser le DNSSEC qui est une sécurisation de l'authentification du DNS en créant des clés publiques et des clés privés. Sans les clés privés, les pirates auront plus de difficultés à détourner le DNS.
 
-# Configuration de la sécurisation du DNSSEC
+# Configuration de la sécurisation DNSSEC
 
 Dans le fichier de configuration de bind "named.conf", il faut ajouter les lignes d'options suivantes: 
 
