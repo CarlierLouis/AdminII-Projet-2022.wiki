@@ -69,7 +69,7 @@ Cette commande génère un fichier signé du fichier de zone. Nous devons donc l
 zone "mes-b3.ephec-ti.be" IN {
    type master;
    // file "/etc/bind/mes-b3.ephec-ti.be";
-   file "/et/bind/mes-b3.ephec-ti.be.signed";
+   file "/etc/bind/mes-b3.ephec-ti.be.signed";
 }
 ```
 
