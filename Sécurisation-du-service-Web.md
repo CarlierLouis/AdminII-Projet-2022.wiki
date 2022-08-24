@@ -10,14 +10,16 @@ Ensuite, il va falloir respecter certaines choses au niveau de notre code PHP af
 
 De plus, une sécurisation est mise en place afin d'empêcher le Cross-Site Scripting (une faille de sécurité permettant d'injecter du contenu dans une page, provoquant ainsi des actions sur les navigateurs web visitant la page).
 
-<br>
+
+
+ 
+# Dépôt GitHub
 
 Une des premières erreurs récurrentes lorsqu'on travaille avec un repository public comme c'est le cas ici, est de laisser de données sensibles (typiquement des identifiants de base de données pour notre cas) dans le code source disponible.
 
 C'est pourquoi ces données ont été remplacées par des valeurs génériques:
 
 ![image](https://user-images.githubusercontent.com/63374771/186387895-9c5bf1ca-4cbc-470d-bec6-59faa88199ef.png)
- 
 
 
 # Mise en place de la certification SSL
