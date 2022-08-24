@@ -27,3 +27,9 @@
 
 * [How to create a valid self signed SSL Certificate?](https://www.youtube.com/watch?v=VH4gXcvkmOY)
 
+* [Cross-site scripting](https://www.google.com/search?q=XSS&rlz=1C1CHBF_frBE985BE985&oq=XSS&aqs=chrome..69i57j0i67l3j0i512l3j69i60.861j1j7&sourceid=chrome&ie=UTF-8)
+
+* [How prevent SQL injection in PHP?](https://stackoverflow.com/questions/60174/how-can-i-prevent-sql-injection-in-php)
+
+* [Preventing SQL injections in PHP](https://blog.sqreen.com/preventing-sql-injections-in-php-and-other-vulnerabilities/)
+
