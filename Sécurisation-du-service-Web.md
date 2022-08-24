@@ -4,7 +4,7 @@
 
 Les vulnérabilités liées à un site et à un service web sont nombreuses et il est important d'établir certaines protections et sécurisations liées à ceux-ci. 
 
-Ici, premièrement je vais mettre en place un certificat SSL pour nos 2 sites.
+Ici, premièrement je vais mettre en place un certificat SSL pour nos 2 sites afin d'appliquer une couche de chiffrement et pour les protéger des interceptions illicites
 
 Ensuite, il va falloir respecter certaines choses au niveau de notre code PHP afin d'empêcher les injections SQL (Une attaque qui permet d'injecter dans la requête SQL en cours un morceau de requête non prévu par le système).
 
