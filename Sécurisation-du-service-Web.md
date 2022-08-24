@@ -4,6 +4,14 @@
 
 Les vulnérabilités liées à un site et à un service web sont nombreuses et il est important d'établir certaines protections et sécurisations liées à ceux-ci. 
 
+Ici, premièrement je vais mettre en place un certificat SSL pour nos 2 sites.
+
+Ensuite, il va falloir respecter certaines choses au niveau de notre code PHP afin d'empêcher les injections SQL (Une attaque qui permet d'injecter dans la requête SQL en cours un morceau de requête non prévu par le système).
+
+De plus, une sécurisation est mise en place afin d'empêcher le Cross-Site Scripting (une faille de sécurité permettant d'injecter du contenu dans une page, provoquant ainsi des actions sur les navigateurs web visitant la page).
+
+<br>
+
 Une des premières erreurs récurrentes lorsqu'on travaille avec un repository public comme c'est le cas ici, est de laisser de données sensibles (typiquement des identifiants de base de données pour notre cas) dans le code source disponible.
 
 C'est pourquoi ces données ont été remplacées par des valeurs génériques:
