@@ -39,3 +39,7 @@
 
 * [COMMENT CORRIGER L'ERREUR INVALID COMMAND 'HEADER'](https://t-php.fr/66-invalid-command-header.html)
 
+* [Sécuriser votre site à l'aide du protocole HTTPS](https://developers.google.com/search/docs/advanced/security/https?hl=fr)
+
+* [Man-in-the-middle attack](https://en.wikipedia.org/wiki/Man-in-the-middle_attack)
+
