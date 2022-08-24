@@ -40,7 +40,16 @@ L’architecture de LoRaWAN est divisé en quatre composants:
 * Serveur réseau
 * Serveur d’applications
 
+![image](https://user-images.githubusercontent.com/63374771/186436742-6159b66e-ef81-455f-a7a3-ff71329d1d86.png)
+
+
 Les End Nodes sont situés à l’extrémité du réseau, ce sont des microcontrôleurs base consommation. Ils peuvent être déployé sur le terrain pendant de nombreuses années sans aucune maintenance. Ils sont équipés d’un émetteur LoRa pour pouvoir envoyer des paquets de données à la passerelle.
+
+Les passerelles de LoRaWAN reçoivent les données des Ends Nodes. Les passerelles sont des transporteurs de paquets et elles permettent de faire la liaison entre les dispositifs et le réseau.
+
+Le serveur réseau reçoit les données des passerelles et les transferts au serveur d'applications.
+
+Le serveur d'application permet d'interpréter les données reçues.
 
 
 # Bibliographie
