@@ -51,6 +51,13 @@ Si tout c'est passé comme prévu la commande reverra:
 
 * Il faut utiliser pour cette dernière étape: ```Import-Certificate -FilePath "ca.pem" -CertStoreLocation Cert:\LocalMachine\Root```.
 
+<br><br>
+
+Si tout s'est passé comme prévu, le certificat devrait être appliqué et considéré comme valide sur les 2 sites:
+
+![image](https://user-images.githubusercontent.com/63374771/186389047-06dff1cf-a521-42b2-ac99-fb8ba99f6968.png)
+
+
 # Protection contre les injections SQL
 
 Le site de b2b établit une connexion avec notre base de données et nous avons depuis celui-ci la possibilité d'ajouter de nouveaux jouets à la db. C'est pourquoi les risques liés à une attaque par injection SQL ne sont pas négliger.
