@@ -8,9 +8,9 @@ Ici, premièrement je vais mettre en place un certificat SSL pour nos 2 sites af
 
 Ensuite, il va falloir respecter certaines choses au niveau de notre code PHP afin d'empêcher les injections SQL (Une attaque qui permet d'injecter dans la requête SQL en cours un morceau de requête non prévu par le système).
 
-De plus, une sécurisation est mise en place afin d'empêcher le Cross-Site Scripting (une faille de sécurité permettant d'injecter du contenu dans une page, provoquant ainsi des actions sur les navigateurs web visitant la page).
+De plus, une sécurisation doit être mise en place afin d'empêcher le Cross-Site Scripting (une faille de sécurité permettant d'injecter du contenu dans une page, provoquant ainsi des actions sur les navigateurs web visitant la page).
 
-
+Pour finir, nous pouvons également citer les attaques DDoS (attaque par déni de service) où le but est de rendre indisponible de service attaqué, ainsi que les attaques par brute force où l'attaquant va tester une à une, toutes les combinaisons possibles.
 
  
 # Dépôt GitHub
