@@ -4,6 +4,13 @@
 
 Les vulnérabilités liées à un site et à un service web sont nombreuses et il est important d'établir certaines protections et sécurisations liées à ceux-ci. 
 
+Une des premières erreurs récurrentes lorsqu'on travaille avec un repository public comme c'est le cas ici, est de laisser de données sensibles (typiquement des identifiants de base de données pour notre cas) dans le code source disponible.
+
+C'est pourquoi ces données ont été remplacées par des valeurs génériques:
+
+![image](https://user-images.githubusercontent.com/63374771/186387895-9c5bf1ca-4cbc-470d-bec6-59faa88199ef.png)
+ 
+
 
 # Mise en place de la certification SSL
 
