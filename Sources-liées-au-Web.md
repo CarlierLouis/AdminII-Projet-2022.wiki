@@ -33,3 +33,9 @@
 
 * [Preventing SQL injections in PHP](https://blog.sqreen.com/preventing-sql-injections-in-php-and-other-vulnerabilities/)
 
+* [X-XSS-Protection – Secure Apache from Cross-Site Scripting](https://tecadmin.net/xss-protection-secure-apache-from-cross-site-scripting/)
+
+* [X-XSS-Protection](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/X-XSS-Protection)
+
+* [COMMENT CORRIGER L'ERREUR INVALID COMMAND 'HEADER'](https://t-php.fr/66-invalid-command-header.html)
+
