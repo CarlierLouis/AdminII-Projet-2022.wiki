@@ -57,6 +57,22 @@ Avant de finir, nous devons signer la zone afin de crypter celle-ci et la rendre
 dnssec-signzone -o mes-b3.ephec-ti.be -N INCREMENT -t -k mes-b3.ephec-ti.be.ksk.key mes-b3.ephec-ti.be mes-b3.ephec-ti.be.zsk.key
 ```
 
+Cette commande génère un fichier signé du fichier de zone. Nous devons donc le référer à la place de l'ancien dans le fichier de configuration de bind.
+
+```bash
+zone "mes-b3.ephec-ti.be" IN {
+   type master;
+   // file "mes-b3.ephec-ti.be";
+   file "mes-b3.ephec-ti.be.signed";
+}
+```
+
+La configuration est désormais finie, maintenant nous pouvons redémarrer le conteneur afin de relancer le service DNS:
+
+```bash
+docker restart dnsext
+```
+
 # Vérification du fonctionnement à l'aide MX Toolbox
 
 
