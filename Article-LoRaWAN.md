@@ -38,7 +38,7 @@ L’architecture de LoRaWAN est divisé en quatre composants:
 * End Nodes
 * Passerelle
 * Serveur réseau
-* Serveur d’applications
+* Serveur d’applications (dans le cloud)
 
 ![image](https://user-images.githubusercontent.com/63374771/186436742-6159b66e-ef81-455f-a7a3-ff71329d1d86.png)
 
@@ -47,9 +47,9 @@ Les End Nodes (nœuds) sont situés à l’extrémité du réseau, ce sont des m
 
 Les passerelles de LoRaWAN reçoivent les données des Ends Nodes. Les passerelles sont des transporteurs de paquets et elles permettent de faire la liaison entre les dispositifs et le réseau. Une passerelle transmet tous les paquets radio en liaison montante au serveur et inversement, sur la liaison descendante, la passerelle LoRa exécute les demandes de transmission provenant du serveur.
 
-Le serveur réseau reçoit les données des passerelles et les transferts au serveur d'applications.
+Le serveur réseau reçoit les données des passerelles et les transferts au serveur d'applications. Un grand nombre de fonctionnalités doivent être implémentées sur ce serveur, comme par exemple le filtrage des paquets en liaison montante en double ou encore l'exécution des mécanismes de gestion du réseau.
 
-Le serveur d'application permet d'interpréter les données reçues.
+Le serveur d'applications permet d'interpréter les données reçues. C'est ce serveur qui est responsable du cryptage, du décryptage et du traitement des payloads de la couche application. De nombreuses application avec différents type de cryptage ou d'encodage peuvent être prise en compte par ce serveur afin d'assurer la sécurité des données et la qualité de la transmission.
 
 # 
 
