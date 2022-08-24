@@ -1,6 +1,6 @@
 > ### _Carlier Louis_
 
-# Article Wiki LoRaWAN - Carlier Louis - MES
+# Article Wiki LoRaWAN - Carlier Louis (MES)
 
 
 
