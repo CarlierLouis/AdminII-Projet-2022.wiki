@@ -31,6 +31,10 @@ LoRaWAN est la couche logicielle qui détermine la manière dont les appareils u
 
 ![image](https://user-images.githubusercontent.com/63374771/186429090-4da121b3-f2ca-4e84-a057-9c6f36a9438b.png)
 
+Source: https://knowhow.distrelec.com/fr/telecommunication/quest-ce-que-la-technologie-lora-lorawan/
+
+<br>
+
 
 Contrairement aux réseaux mobiles "classique" (4G, 5G), LoraWAN n'est pas taillé pour transporter de grande quantité de données, il n'est pas fait pour êtres utiliser pour satisfaire les besoins des smartphones par exemple. La technologie de modulation de fréquence utilisée ne permet de faire circuler que des petites quantité de données, comme par exemple avec les données émises par des capteurs à ultrasons ou de température par exemple. Le débit de transfert est compris entre 0,3 et 50 kilobits par seconde, ce qui est vraiment faible.
 
@@ -42,6 +46,8 @@ Tableau comparatif des différentes technologies LPWAN:
 
 ![image](https://user-images.githubusercontent.com/63374771/186467492-5856ac47-fdd2-4550-815f-6fa9df5dc959.png)
 
+Source: http://cedric.cnam.fr/~bouzefra/cours/cours_Lora.pdf
+
 
 # Fonctionnement et architecture de LoRaWAN 
 
@@ -52,6 +58,10 @@ L’architecture de LoRaWAN est divisé en quatre composants:
 * Serveur d’applications (dans le cloud)
 
 ![image](https://user-images.githubusercontent.com/63374771/186436742-6159b66e-ef81-455f-a7a3-ff71329d1d86.png)
+
+Source: https://knowhow.distrelec.com/fr/telecommunication/quest-ce-que-la-technologie-lora-lorawan/
+
+<br>
 
 
 Les End Nodes (nœuds) sont situés à l’extrémité du réseau, ce sont des microcontrôleurs base consommation. Ils peuvent être déployé sur le terrain pendant de nombreuses années sans aucune maintenance. Ils sont équipés d’un émetteur LoRa pour pouvoir envoyer des paquets de données à la passerelle.
@@ -67,6 +77,10 @@ Le serveur d'applications permet d'interpréter les données reçues. C'est ce s
 Chaque opérateur LoRaWAN dispose de son propre réseau et donc de sa propre carte de couverture. Il y a un total de 170 opérateurs dans le monde (chiffre de mai 2022) proposent un réseau LoRaWAN dans plus de 162 pays. En Belgique, le réseau est proposé par Proximus.
 
 ![image](https://user-images.githubusercontent.com/63374771/186466575-e27ad0e2-2fdc-4754-ba5c-3300da29cdc2.png)
+
+Source: http://cedric.cnam.fr/~bouzefra/cours/cours_Lora.pdf
+
+<br>
 
 
 
@@ -106,6 +120,8 @@ L'équipement envoie la requête contenant ces 3 paramètres ainsi qu’un MIC c
 Ensuite, les clés de session vont pouvoir être calculées à partir des données présentes dans la réponse du serveur.
 
 ![image](https://user-images.githubusercontent.com/63374771/186460781-fc8c12ce-b18f-4328-a89b-d8cb49bd9f4e.png)
+
+Source: https://www.frugalprototype.com/technologie-lora-reseau-lorawan/
 
 
 A chaque nouvelle session, ces clés sont renouvelées.
