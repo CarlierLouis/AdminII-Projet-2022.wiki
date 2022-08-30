@@ -74,7 +74,8 @@ Le site de b2b établit une connexion avec notre base de données et nous avons 
 
 Quelque soit la base de données utilisée, une bonne façon d'éviter les menaces liées aux injections SQL est de séparer les données de SQL. De cette manière, les données restent des données et ne seront jamais interprétées comme des commandes.
 
-Il faut utiliser des instructions préparées et des requêtes paramétrées, il s'agit d'instructions SQL qui sont envoyées et analysées par le serveur de base de données séparément de tous les paramètres. De cette manière, il est impossible pour une personne malveillante d'injecter du code SQL.
+L'instruction ```prepare``` est très utiles afin de contourner les injections SQL, car les valeurs des paramètres, qui sont transmises ultérieurement à l'aide d'un protocole différent, n'ont pas besoin d'être correctement échappées. Si le modèle d'instruction d'origine n'est pas dérivé d'une entrée externe, l'injection SQL ne peut pas se produire.
+
 
 Partie du code du fichier _index.php_ concernée:
 
