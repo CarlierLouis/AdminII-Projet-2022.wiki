@@ -14,6 +14,10 @@ Ce protocole est utilisé dans le cadre de l'internet des objets, c'est à dire 
 
 ![image](https://user-images.githubusercontent.com/63374771/186428645-009de9d6-52d1-4146-a6f8-b5bf9ca59d41.png)
 
+Source: https://knowhow.distrelec.com/fr/telecommunication/quest-ce-que-la-technologie-lora-lorawan/
+
+<br>
+
 
 Il est est fondé sur la technologie de modulation propriétaire LoRa et est créée en 2009 par la start-up grenobloise Cycléo. L'entreprise a ensuite été rachetée en 2012 pour 21 millions de dollars par le spécialiste américain des semi-conducteurs Semtech. 
 
@@ -65,11 +69,16 @@ Chaque opérateur LoRaWAN dispose de son propre réseau et donc de sa propre car
 ![image](https://user-images.githubusercontent.com/63374771/186466575-e27ad0e2-2fdc-4754-ba5c-3300da29cdc2.png)
 
 
+
 # Sécurité du réseau LoRaWAN
 
 Une sécurité irréprochable est indispensable pour toute conception LPWAN. LoRaWAN utilise un cryptage AES 128 bits et comprend deux couches de sécurité indépendantes : une clé de session réseau (NwkSKey) et une clé de session d'application (AppSKey).
 
 ![image](https://user-images.githubusercontent.com/63374771/186444981-5792bc03-2e4f-4ccd-8bcb-cc5240dd1b6e.png)
+
+Source: https://www.digikey.be/fr/articles/develop-lora-for-low-rate-long-range-iot-applications
+
+<br>
 
 _Le flux de données d'un dispositif de terminaison LoRa vers l'application inclut un processus de cryptage et de décryptage au début et à la fin de la chaîne, pour que seuls le capteur du nœud d'extrémité et l'application aient accès aux données en texte brut._
 
